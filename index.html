@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="StudyOS">
+<meta name="theme-color" content="#ede8dc" id="metaTheme">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAIVUlEQVR42u3dd3cVRRjH8XkRhEAgPSQ3CYINDb3Ze++9YMPeUIQAKlasqCgq1hB6S4iKCIIo+qbizsxO2Jt54p3du8GdeX57vn+Tezifc+/u7BSxtOefJT1/y2ab5sgWR83VnVw8zzT/5KKoBaaFUX9FLVxkWmxaIluw9M+4C0wXyuZHXRR1Qnax6pIT83SXmi77Qzf3ctMVpiujjs+5ynS16Zrjs3XXHou7TnX9sR7dDbrfe26MO/8m082qW6KOnhd1q+k20+1HZ8mOzLrDdKfqriPn6u6O+k12j+ycqHtN96nuPxx1dtQDpgdNyw6ftexX2UOqh+POfMT06KG4x2Qzo5abHo/6ZeYTshlRT5qeijvj6Z/jnlE9Gzf9Od1P0583vSDrjnpRJiADMkgZ3Ss0DsiADEtG94ohARmQQcpI4IAMyCiX0f2SxgEZkGHJ6JI4IAMyKBkxDsiADFtG18tDAjIgg5ShcEAGZFAyRnBABmSMltG1UuKADMggZCgckAEZlIyulQcFZEAGKaPzFY0DMiDDkqFwQAZkUDIkDsiADFJG56oIB2RABiUjgQMyIKNcRudqjQMyIMOSoXBABmRQMjQOyIAMQkapV+GADMiwZZR6BwVkQAYpI4EDMiCjXEZpjcYBGZBhyVA4IAMyKBkJHJABGeUySms1DsiADEtGh8QBGZBByYhxQAZk2DI61g0KyIAMUkYCB2RARrmMjlcHBGRABilD4YAMyKBkJHBABmSUy+h4TeOADMiwZLRLHJABGZSMGAdkQIYto/31AQEZkEHKUDggAzIoGRoHZEAGIaN9vcYBGZBhyWhff0BABmSQMgwOyIAMS8a0NyIckAEZlAyJAzIgg5Qx7U2NAzIgw5KhcEAGZFAyEjggAzLKZUx7S+MosIzh9FcqGRX/tVQyMnzawspQOIr9nZEFR5rvjMo40nxnZMRRSBltIzgK+2uSDYf7r4krDrdfkyw4iiqj7e39ouD3GRn+u1PdZzjhcL7PyISjoDIkjoLfgWbBUfV9xlhXxTvQjDgKKSOBo6jPJtlxWDKG87vGejbJgqOoMtre0TiCfmodHs8rmKdWW4bCEa6M4dN1BSkjgQMyqvQRnIy2dzWOsGQM/39XSDJaJQ7IyNdHKDI0DsgYBx/+y2jdsF9Axrj48F9G64Z9AjLG6fJdRut7GgdkjJMPn2UoHIxlzFx+yGWYqzofvspI4OAkI/kWPtUYaLY/56mM1vc1DjYy7Jk7TjjKR8ez+PBQRovEwWMMdKzZfk5D49ToeBYcXsmQODjLcMUxxnuTdD58k9HygcbBVcYMFxz/+UYtpQ+fZCgcQb+Frzh3vPo3au4fxi8ZCRwsZTjiqPiuNZ0PT2S0fLhXeLfeJEcZLjgc38K74vBHhsLBWIbLShP3t/CuPjyR0Rzj8GeNWubxjLHmjjvgcJ2fkQpH8WU0fxTh8Gr1Yr4ynHCkmZ/hiMMLGRJHYDJyX6OWauaO4yf0QkbzxxqHJyuec5fhiiPNzB1XHIWXoXD4sxY+BY781qilndPlhMMHGSM4mMpwedGaYU6Xq49iy2jeKHH4sX+GK46U+2dUnpCRfrafE47Cy1A4PNlZZTisq/gymjbuEb7suRMgjmLLaPpE4fBiN6bQcBRehsThyz5dAeIotowEjsLv4BYajsLLaPpU4/Bhb78wcRRYhsLh1a6P+M44bTIMDsb7gTotLPBz7niVMpo+i3Dw3ik21FUF1ctoVDhY7yEc6qqC6mU0btojmO8u7YSDpYzGTbsF833Hg1xvkouMBA6uO9K74eAoo/FzjYPxWQXhrUTKS4bCwfsUi/BWIuUlI4GD6/kmrjj4yWj4QuNgfPJNYGvUcpShcPA+EymwNWo5ypA4mJ+W5YSDpYyGzRIH63PUQlq9mK8MhYP3CXshrV7MV0bD5l2C+dmLIa1ezFdGw5caB+NTOR1WpzGVoXDwPq81mHWtucuo/yrCwfuM52DWteYuQ+Jgfvq3Kw5+Muq/1jgYnwsfxorn8ZChcDCW4YSDqwyNg6+MzlWVcbCVUb9F4+AqwxUHSxn1W3YKzjI6Vzvg4CpjqsbBVoYrDpYypn6zU3CW4YSDqwyFg7GMUq8zDn4yEjhYyij1DjrhYClj6rcaB1cZTji4ylA4GMsoramMg60Mg4OrDFccLGVM+S7CwViGEw6uMmIcbGWU1jrj4Cdjyvc7BGcZHY44WMpQOBjLcMLBVUYCB0sZHetccDCVMeUHjYOrDEccPGUoHOzHQKu5ApaRwMF4DLQqHOHKqPtR4+A9BpoDjhBlKBzsx0CrxRGoDIkDY6BV4QhXRl2fxsF7DLSaK2AZdX3bBZ+nVs5zujLIMDggAzIsGXVbIxyQARmUjFM4IAMyRsmY3K9wQAZk2DIkDsiADFJGAgdkQEa5jMnbNA7IgAxLhsIBGZBByUjggAzIKJcxefs2ARmQQcqYJHFABmRQMmIckAEZtoxJO7YJyIAMUobCARmQQclI4IAMyCiXMWmnxgEZkGHJUDggAzIoGRoHZEAGIaN2V4QDMiCDklG7q19ABmSQMmp39wvIgAxShsIBGZBByUjggAzIKJdRu0fjgAzIsGQoHJABGZSMUzggAzJGyZi4V+GADMiwZUgckAEZpIwEDsiAjHIZE/dtFZABGaQMhQMyIIOSYXBABmRYMibuj3BABmRQMmpGcEAGZIySUXNA4YAMyLBlSByQARmkjBEckAEZo2XUDEgckAEZhAyFAzIgg5JRM9AnIAMySBk1gxoHZECGJWOCxAEZkEHJiHFABmTYMiYc7BOQARmkDIUDMiCDkmFwQAZkWDImDPX9C4WplelIIMNxAAAAAElFTkSuQmCC">
+<title>StudyOS · Psicologia CESPU 2026/27</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+html{color-scheme:light}
+html[data-theme="noturno"]{color-scheme:dark}
+body,.app{
+ --bg:#e5dfd2;--top:#ede8dc;--panel:#f1ede3;--col:#dad3c4;--today:#c8ded0;--over:#ccd6ec;
+ --card:#f7f3ea;--done:#ebe5d8;--inp:#f3efe5;--menu:#f5f1e7;--hover:#e5dfd1;--seg:#d7d0c0;
+ --line:#cbc3b2;--line2:#b3aa96;--ink:#212623;--mute:#5b625c;--out:#afa898;
+ --pri:#264b43;--pri-h:#1d3b34;--pri-ink:#f6f3eb;--accent:#2b597a;--focus:#8da9c4;
+ --red:#c93333;--yel:#c2780c;--grn:#1b7f46;--r:12px;
+ --cal-ex:#f3d4d1;--cal-rec:#f3e1bf;--cal-fer:#cee4d5;--cal-pl:#9fb3d9;
+ --b-alta-bg:#f4d5d2;--b-alta-fg:#9e2222;--b-alta-bd:#e5b2ad;
+ --b-med-bg:#f3e2be;--b-med-fg:#8f5807;--b-med-bd:#e2c68b;
+ --b-bx-bg:#dfdace;--b-bx-fg:#4a504b;--b-bx-bd:#cac3b4;
+ --b-re-bg:#e2daf2;--b-re-fg:#5b32a8;
+ --st-ini-bg:#dae6f5;--st-ini-fg:#1d4b8f;--st-ini-bd:#b5cbe8;
+ --st-rev-bg:#f3e4c2;--st-rev-fg:#8f5807;--st-rev-bd:#e2c88e;
+ --st-fin-bg:#d3eadb;--st-fin-fg:#17693a;--st-fin-bd:#a9d4b7;
+}
+body[data-theme="ardosia"],body[data-theme="ardosia"] .app{
+ --bg:#d9e1ea;--top:#e3eaf1;--panel:#e8eef4;--col:#cdd6e2;--today:#c5dfd8;--over:#c6d4ee;
+ --card:#eef3f7;--done:#e1e8f0;--inp:#eaf0f5;--menu:#eef3f7;--hover:#dbe3ed;--seg:#c7d2df;
+ --line:#b8c5d4;--line2:#9dafc3;--ink:#1d283a;--mute:#516072;--out:#97a5b6;
+ --pri:#2a486b;--pri-h:#203854;--pri-ink:#f2f6fa;--accent:#2c5d8f;--focus:#83a5cc;
+ --cal-ex:#f0d2d4;--cal-rec:#efe0c1;--cal-fer:#cae3d7;--cal-pl:#93aed8;
+ --b-bx-bg:#d8e0ea;--b-bx-fg:#465466;--b-bx-bd:#bfcbd9;
+}
+body[data-theme="noturno"],body[data-theme="noturno"] .app{
+ --bg:#131720;--top:#191f2a;--panel:#1d2431;--col:#171c26;--today:#182a24;--over:#222c44;
+ --card:#242c3b;--done:#1c222e;--inp:#1a202c;--menu:#262f3f;--hover:#313c50;--seg:#141821;
+ --line:#313b4e;--line2:#445169;--ink:#e7ecf4;--mute:#9aa6ba;--out:#535f73;
+ --pri:#3f7d6e;--pri-h:#4b9180;--pri-ink:#f4f8f7;--accent:#7cb0e8;--focus:#5578a8;
+ --red:#e05252;--yel:#e09b35;--grn:#35a866;
+ --cal-ex:#48262b;--cal-rec:#453620;--cal-fer:#1f3b2e;--cal-pl:#5672a8;
+ --b-alta-bg:#482529;--b-alta-fg:#f8a5a5;--b-alta-bd:#6e363c;
+ --b-med-bg:#46361d;--b-med-fg:#f5ca7b;--b-med-bd:#6b522a;
+ --b-bx-bg:#2f3747;--b-bx-fg:#b8c2d4;--b-bx-bd:#434e63;
+ --b-re-bg:#33294d;--b-re-fg:#cbb6f8;
+ --st-ini-bg:#1f3352;--st-ini-fg:#9ec5ff;--st-ini-bd:#314f7a;
+ --st-rev-bg:#44351d;--st-rev-fg:#f5ca7b;--st-rev-bd:#69512a;
+ --st-fin-bg:#1c3b2c;--st-fin-fg:#8ce0b1;--st-fin-bd:#2c5c44;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink)}
+.app{background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,Segoe UI,sans-serif;font-size:14px;line-height:1.45;min-height:100%}
+h1,h2,h3,h4,.tag,button,.tab,.display,.subtab,th{font-family:'Outfit',system-ui,-apple-system,Segoe UI,sans-serif}
+input,select,textarea{font-family:'DM Sans',system-ui,sans-serif;font-size:13px;color:var(--ink);background-color:var(--inp)}
+select option{background-color:var(--menu);color:var(--ink)}
+h1,h2,h3,h4{margin:0;font-weight:600;letter-spacing:-.01em}
+a{color:var(--accent)}
+.wrap{max-width:1500px;margin:0 auto;padding:0 20px}
+/* header */
+.top{background:var(--top);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.top-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#264b43,#2b7a78);color:#f6f3eb;display:grid;place-items:center;font-family:Outfit;font-weight:700}
+.brand h1{font-size:19px}
+.brand small{display:block;color:var(--mute);font-size:12px;font-family:'DM Sans'}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:9px;padding:7px 12px;font-size:13px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.btn:hover{border-color:var(--line2);background:var(--hover)}
+.btn.pri{background:var(--pri);color:var(--pri-ink);border-color:var(--pri)}
+.btn.pri:hover{background:var(--pri-h)}
+.btn.danger{background:var(--red);border-color:var(--red);color:#f7f4ec}
+.btn.sm{padding:4px 9px;font-size:12px}
+.hero{display:grid;grid-template-columns:minmax(260px,320px) 1fr minmax(240px,320px);gap:14px;padding:0 0 16px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.cal-head h4{font-size:14px;text-transform:capitalize}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:12px}
+.cal-grid .dh{color:var(--mute);font-family:Outfit;font-weight:500;padding:2px 0}
+.cal-grid .d{position:relative;padding:5px 0 7px;border-radius:7px;cursor:default}
+.cal-grid .d.out{color:var(--out)}
+.cal-grid .d.today{outline:2px solid var(--pri);font-weight:700}
+.cal-grid .d.exames{background:var(--cal-ex)}
+.cal-grid .d.recurso{background:var(--cal-rec)}
+.cal-grid .d.ferias{background:var(--cal-fer)}
+.cal-grid .d.plan{box-shadow:inset 0 -2px 0 var(--cal-pl)}
+.cal-grid .dots{position:absolute;left:0;right:0;bottom:1px;display:flex;justify-content:center;gap:2px}
+.cal-grid .dots i{width:5px;height:5px;border-radius:50%}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;font-size:11.5px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:4px}
+.legend b{width:10px;height:10px;border-radius:3px;display:inline-block}
+.count{display:flex;flex-direction:column;justify-content:center;gap:6px}
+.count .big{font-family:Outfit;font-size:54px;font-weight:700;line-height:1;letter-spacing:-.03em}
+.count .lbl{color:var(--mute);font-size:13px}
+.count .exam{font-family:Outfit;font-size:17px;font-weight:600}
+.count .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.prov{font-size:11.5px;color:var(--yel);font-weight:600}
+.keyd{font-size:12.5px;display:flex;flex-direction:column;gap:6px}
+.keyd div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--line);padding-bottom:5px}
+.keyd div span:last-child{color:var(--mute);white-space:nowrap}
+.keyd div.past{opacity:.5}
+/* tabs */
+.tabs{display:flex;gap:4px;overflow-x:auto;white-space:nowrap;border-top:1px solid var(--line);background:var(--top)}
+.tab{border:none;background:var(--top);padding:12px 14px;font-size:14px;font-weight:500;color:var(--mute);cursor:pointer;border-bottom:2px solid var(--top)}
+.tab:hover{background:var(--hover);color:var(--ink)}
+.tab.on{color:var(--ink);border-bottom-color:var(--pri);background:var(--top);font-weight:600}
+main{padding:18px 0 calc(60px + env(safe-area-inset-bottom))}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.seg{display:inline-flex;background:var(--seg);border-radius:10px;padding:3px;gap:2px;border:1px solid var(--line)}
+.seg button{border:none;background:var(--seg);padding:6px 12px;border-radius:8px;font-size:13px;font-weight:500;color:var(--mute);cursor:pointer}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.subtabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
+.subtab{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 11px;cursor:pointer;text-align:left;font-size:13px;font-weight:600;min-width:96px;color:var(--ink)}
+.subtab:hover{background:var(--hover)}
+.subtab small{display:block;font-family:'DM Sans';font-weight:400;color:var(--mute);font-size:11px}
+.subtab.on{background:var(--pri);color:var(--pri-ink);border-color:var(--pri)}
+.subtab.on small{color:var(--pri-ink);opacity:.82}
+.subtab .now{display:inline-block;width:7px;height:7px;border-radius:50%;background:#34c759;margin-left:5px;vertical-align:middle}
+.subtab.rev{border-style:dashed}
+.weekinfo{display:grid;grid-template-columns:1.2fr 2fr;gap:12px;margin-bottom:12px}
+.prog{height:8px;background:var(--seg);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--pri);border-radius:99px;transition:width .3s}
+.kpi{display:flex;gap:18px;flex-wrap:wrap;margin-top:8px}
+.kpi div{font-size:12px;color:var(--mute)}
+.kpi b{display:block;font-family:Outfit;font-size:20px;color:var(--ink)}
+.goals{display:flex;flex-wrap:wrap;gap:6px}
+/* tags */
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:500;padding:2px 8px;border-radius:99px;white-space:nowrap;line-height:1.5;color:var(--ink)}
+.tag.subj i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.imp-alta{background:var(--b-alta-bg);color:var(--b-alta-fg)}
+.imp-media{background:var(--b-med-bg);color:var(--b-med-fg)}
+.imp-baixa{background:var(--b-bx-bg);color:var(--b-bx-fg)}
+.reins{background:var(--b-re-bg);color:var(--b-re-fg)}
+.kind{font-size:11px;color:var(--mute);font-family:Outfit;margin-left:auto}
+/* board */
+.days{display:grid;grid-template-columns:repeat(7,minmax(185px,1fr));gap:10px;overflow-x:auto;padding-bottom:8px}
+.kan{display:grid;grid-template-columns:repeat(4,minmax(240px,1fr));gap:10px;overflow-x:auto;padding-bottom:8px}
+.col{background:var(--col);border:1px solid var(--line);border-radius:var(--r);padding:8px;min-height:220px;display:flex;flex-direction:column;gap:8px;transition:background .15s}
+.col.over{background:var(--over);outline:2px dashed var(--accent)}
+.col.today{background:var(--today);border-color:var(--st-fin-bd)}
+.col.past .card{opacity:.9}
+.col-h{display:flex;justify-content:space-between;align-items:baseline;padding:2px 4px 4px}
+.col-h h4{font-size:14px}
+.col-h small{color:var(--mute);font-size:11.5px}
+.col-h .addmini{border:1px solid transparent;background:var(--col);border-radius:6px;cursor:pointer;color:var(--mute);font-size:16px;line-height:1;padding:1px 4px}
+.col.today .col-h .addmini{background:var(--today)}
+.col-h .addmini:hover{background:var(--card);border-color:var(--line);color:var(--ink)}
+.col-sub{font-size:11px;color:var(--mute);padding:0 4px;margin-top:-6px}
+.card{background:var(--card);border:1px solid var(--line);border-left:3.5px solid var(--c);border-radius:10px;padding:9px 10px;cursor:grab;display:flex;flex-direction:column;gap:6px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.card:hover{box-shadow:0 4px 12px rgba(0,0,0,.09);border-color:var(--line2)}
+.card.dragging{opacity:.45}
+.card.done{background:var(--done)}
+.card.done .card-title{text-decoration:line-through;color:var(--mute)}
+.card-top{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.card-title{font-size:13px;font-weight:500;line-height:1.35}
+.card-date{font-size:11.5px;color:var(--mute)}
+.card-ctrl{display:flex;gap:4px;align-items:center}
+.card-ctrl select{flex:1;min-width:0;border:1px solid var(--line);border-radius:7px;padding:3px 4px;font-size:11.5px;background:var(--inp);cursor:pointer}
+.st-todo{color:var(--mute);background:var(--inp)!important}.st-iniciado{color:var(--st-ini-fg);background:var(--st-ini-bg)!important;border-color:var(--st-ini-bd)!important}.st-revisar{color:var(--st-rev-fg);background:var(--st-rev-bg)!important;border-color:var(--st-rev-bd)!important}.st-finalizado{color:var(--st-fin-fg);background:var(--st-fin-bg)!important;border-color:var(--st-fin-bd)!important}
+.ico{border:none;background:var(--card);cursor:pointer;padding:3px 4px;border-radius:6px;font-size:13px;color:var(--mute)}
+.card.done .ico{background:var(--done)}
+.ico:hover{background:var(--hover);color:var(--ink)}
+.empty{color:var(--mute);background:var(--panel);font-size:12px;text-align:center;padding:16px 4px;border:1px dashed var(--line2);border-radius:10px}
+/* solid custom dropdown menu */
+.selhide{display:none!important}
+.selbtn{display:inline-flex;align-items:center;justify-content:space-between;gap:6px;border:1px solid var(--line);border-radius:8px;padding:7px 9px;background:var(--inp);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;font-size:13px;cursor:pointer;text-align:left;width:100%;min-width:0}
+.selbtn:hover{border-color:var(--line2);background:var(--hover)}
+.selbtn.themesel{width:auto;background:var(--card);font-family:'Outfit',system-ui,sans-serif;font-weight:500;border-radius:9px;padding:7px 11px}
+.card-ctrl .selbtn{flex:1;border-radius:7px;padding:4px 7px;font-size:11.5px}
+.selbtn>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.selbtn::after{content:'▾';font-size:11px;color:currentColor;opacity:.75;flex:none}
+.selbtn.imp-alta{background:var(--b-alta-bg);color:var(--b-alta-fg);border-color:var(--b-alta-bd)}
+.selbtn.imp-media{background:var(--b-med-bg);color:var(--b-med-fg);border-color:var(--b-med-bd)}
+.selbtn.imp-baixa{background:var(--b-bx-bg);color:var(--b-bx-fg);border-color:var(--b-bx-bd)}
+.ddmenu{position:fixed;display:none;background:var(--menu);color:var(--ink);border:1px solid var(--line2);border-radius:10px;box-shadow:0 14px 36px rgba(0,0,0,.26);padding:4px;z-index:200;max-height:260px;overflow-y:auto;min-width:155px}
+.ddmenu.on{display:block}
+.ddopt{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;border:none;background:var(--menu);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;font-size:13px;padding:8px 10px;border-radius:7px;cursor:pointer;text-align:left}
+.ddopt:hover,.ddopt.on{background:var(--hover);font-weight:600}
+.ddopt i{font-style:normal;color:var(--pri);font-weight:700;flex:none}
+/* generic */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mt{margin-top:12px}
+.muted{color:var(--mute)}
+.small{font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{font-weight:500;color:var(--mute);text-align:left;font-size:12px;padding:8px;border-bottom:1px solid var(--line)}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:none}
+.tblwrap{overflow-x:auto}
+.inp{border:1px solid var(--line);border-radius:8px;padding:7px 9px;background:var(--inp);color:var(--ink);width:100%}
+.inp:focus,.selbtn:focus{outline:2px solid var(--focus);border-color:var(--accent)}
+label.f{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--mute);font-weight:500}
+.subjblock{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:14px;overflow:hidden}
+.subjhead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 14px;border-left:5px solid var(--c);background:linear-gradient(90deg,var(--cbg),var(--panel) 65%)}
+.subjhead h3{font-size:16px}
+.subjhead .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;color:var(--mute)}
+.subjbody{padding:4px 14px 12px;background:var(--card)}
+.pill{font-size:11.5px;padding:2px 8px;border-radius:99px;font-family:Outfit;font-weight:500;white-space:nowrap}
+.p-np{background:var(--b-bx-bg);color:var(--mute)}.p-todo{background:var(--b-bx-bg);color:var(--b-bx-fg)}.p-curso{background:var(--st-ini-bg);color:var(--st-ini-fg)}.p-rev{background:var(--st-rev-bg);color:var(--st-rev-fg)}.p-fin{background:var(--st-fin-bg);color:var(--st-fin-fg)}
+.trello{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,1fr);gap:10px;overflow-x:auto;padding-bottom:8px}
+.tcol{background:var(--col);border:1px solid var(--line);border-radius:var(--r);padding:8px;display:flex;flex-direction:column;gap:8px}
+.tcol-h{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;border-top:4px solid var(--c)}
+.tcol-h h4{font-size:14px;line-height:1.25}
+.tcard{background:var(--card);border-radius:10px;padding:9px 10px;border:1px solid var(--line);font-size:12.5px}
+.tcard h5{margin:0 0 6px;font-family:Outfit;font-size:12px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:2px 0}
+.acc-r{color:var(--red);font-weight:700}.acc-y{color:var(--yel);font-weight:700}.acc-g{color:var(--grn);font-weight:700}
+.accbg-r{background:var(--b-alta-bg)}.accbg-y{background:var(--b-med-bg)}.accbg-g{background:var(--st-fin-bg)}
+.accbox{border-radius:10px;padding:8px 12px;font-size:13px}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-family:Outfit;font-weight:500;padding:2px 7px;border-radius:6px;color:var(--ink);white-space:nowrap}
+.cyc td{vertical-align:top;min-width:110px}
+.cyc .chips{display:flex;flex-direction:column;gap:3px}
+.stack{display:flex;height:10px;border-radius:99px;overflow:hidden;background:var(--seg)}
+.stack i{display:block;height:100%}
+.note{font-size:12.5px;color:var(--mute);background:var(--hover);border-radius:10px;padding:10px 12px;line-height:1.5}
+.note b{color:var(--ink)}
+/* modal */
+.mb{position:fixed;inset:0;background:rgba(15,18,22,.64);display:none;align-items:flex-start;justify-content:center;padding:6vh 14px;z-index:100;overflow:auto}
+.mb.on{display:flex}
+.modal{background:var(--menu);color:var(--ink);border:1px solid var(--line2);border-radius:14px;width:min(560px,100%);padding:18px;box-shadow:0 24px 64px rgba(0,0,0,.35)}
+.modal h3{font-size:17px;margin-bottom:12px;color:var(--ink)}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mgrid .full{grid-column:1/-1}
+.mact{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}
+.err{color:var(--red);font-size:12px;margin-top:8px;min-height:1em}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--pri);color:var(--pri-ink);padding:9px 16px;border-radius:10px;font-size:13px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:250}
+.toast.on{opacity:1}
+.days,.kan,.subtabs,.tabs,.trello{-webkit-overflow-scrolling:touch}
+@media (max-width:1100px){.hero{grid-template-columns:1fr 1fr}.hero .keyp{grid-column:1/-1}.weekinfo{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}}
+@media (max-width:700px){.hero,.grid2,.grid3{grid-template-columns:1fr}.mgrid{grid-template-columns:1fr}.count .big{font-size:42px}.wrap{padding:0 12px}.inp,.selbtn{font-size:16px}.selbtn.themesel{font-size:13px}.card-ctrl .selbtn{font-size:13px}.days{grid-template-columns:repeat(7,minmax(265px,82vw));scroll-snap-type:x mandatory}.kan{grid-template-columns:repeat(4,minmax(265px,82vw));scroll-snap-type:x mandatory}.days .col,.kan .col{scroll-snap-align:start}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <header class="top">
+    <div class="wrap">
+      <div class="top-row">
+        <div class="brand">
+          <div class="logo">Ψ</div>
+          <div><h1>StudyOS · Psicologia</h1><small>Universidade CESPU · Licenciatura em Psicologia · 3.º ano · 2026/27</small></div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;align-items:center">
+          <select id="themeSel" class="themesel" title="Tema de cores"><option value="areia">🎨 Areia &amp; Sálvia</option><option value="ardosia">🎨 Ardósia Suave</option><option value="noturno">🌙 Noturno</option></select>
+          <button class="btn" data-act="settings">⚙ Definições</button>
+          <button class="btn" data-act="export">⬇ Backup</button>
+          <button class="btn" data-act="import">⬆ Importar</button>
+        </div>
+      </div>
+      <div class="hero" id="hero"></div>
+      <nav class="tabs" id="tabs"></nav>
+    </div>
+  </header>
+  <main><div class="wrap" id="view"></div></main>
+  <div class="mb" id="mb"><div class="modal" id="modal"></div></div>
+  <div class="ddmenu" id="ddmenu"></div>
+  <div class="toast" id="toast"></div>
+  <input type="file" id="importFile" accept="application/json" style="display:none">
+</div>
+
+<script>
+/* ============================================================
+   StudyOS · Psicologia CESPU — tudo num só ficheiro.
+   Os dados ficam guardados no navegador (localStorage).
+   ============================================================ */
+const LS_KEY='studyos-psi-cespu-v1';
+const DOW=['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'];
+const DOWL=['Segunda','Terça','Quarta','Quinta','Sexta','Sábado','Domingo'];
+const MONTHS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const STATUS={todo:'Por iniciar',iniciado:'Iniciado',revisar:'Revisar',finalizado:'Finalizado'};
+const ST_ORDER=['todo','iniciado','revisar','finalizado'];
+const IMP={alta:'Alta',media:'Média',baixa:'Baixa'};
+const IMP_W={alta:3,media:2,baixa:1};
+const KIND={estudo:'Estudo',consolidacao:'Consolidação',revisao:'Revisão',pratica:'Prática',simulado:'Simulado'};
+const METHODS=['Questões','Aula','Leitura'];
+const GERAL={id:'geral',short:'Geral',name:'Geral (todas as UCs)',color:'#94a3b8'};
+const TABS=[['plan','Planeamento semanal'],['ciclos','Ciclos de estudo'],['ucs','Unidades curriculares'],['stats','Estatísticas'],['tempo','Tempo de estudo']];
+
+/* Calendário escolar oficial IUCS-CESPU 2026/27 (calendário geral, licenciaturas) */
+const KEY_DATES=[
+ {from:'2026-12-21',to:'2026-12-31',label:'Férias de Natal',type:'ferias'},
+ {from:'2027-01-08',to:'2027-01-08',label:'Último dia de aulas · 1.º sem.',type:'aulas'},
+ {from:'2027-01-11',to:'2027-01-29',label:'Época normal · 1.º sem.',type:'exames'},
+ {from:'2027-02-01',to:'2027-02-12',label:'Época de recurso · 1.º sem.',type:'recurso'},
+ {from:'2027-02-15',to:'2027-02-15',label:'Início do 2.º semestre',type:'aulas'},
+ {from:'2027-03-22',to:'2027-03-29',label:'Férias da Páscoa',type:'ferias'},
+ {from:'2027-06-11',to:'2027-06-11',label:'Último dia de aulas · 2.º sem.',type:'aulas'},
+ {from:'2027-06-14',to:'2027-07-02',label:'Época normal · 2.º sem.',type:'exames'},
+ {from:'2027-07-05',to:'2027-07-16',label:'Época de recurso · 2.º sem.',type:'recurso'}
+];
+
+/* UCs e conteúdos — baseados nas Fichas-Resumo oficiais da Licenciatura em Psicologia (CESPU).
+   Os títulos com numeração romana/árabe seguem a ficha; tópicos muito amplos foram subdivididos.
+   Relevância (a/m/b) = estimativa do peso provável na avaliação: edite à vontade no separador UCs. */
+const BASE='https://inforestudante.cespu.pt/nonio/ensino/init.do?args=';
+const SEED=[
+ {id:'EOP',code:'01153226',name:'Entrevista e Observação Psicológica',short:'Entrevista',sem:'S1',turmas:'PL1, T1',color:'#0ea5e9',link:BASE+'30765745307450931',topics:[
+  ['I. Definição e delimitação conceptual da entrevista psicológica','m'],
+  ['I. Entrevista psicológica vs. noções associadas (conversa, anamnese, interrogatório)','b'],
+  ['II. Considerações técnicas e conceptuais: quadro teórico, método e objetivos','a'],
+  ['III. Tipos de entrevista: estruturada, semiestruturada e livre/não-diretiva','a'],
+  ['III. Modalidades por contexto: clínica, diagnóstica, seleção, aconselhamento, forense','m'],
+  ['IV. Competências básicas de entrevista: escuta ativa, reformulação, empatia (Rogers)','a'],
+  ['IV. Comunicação verbal e não verbal; observação e auto-observação','a'],
+  ['IV. Fases da entrevista e atitudes facilitadoras vs. obstrutivas','m'],
+  ['Observação clínica (Ciccone): métodos, registo e enviesamentos','m'],
+  ['PL: treino de entrevista, role-play e análise crítica de casos','m']]},
+ {id:'ITP',code:'01153995',name:'Introdução às Técnicas Psicométricas',short:'Psicometria',sem:'S1',turmas:'PL1, T1',color:'#8b5cf6',link:BASE+'30765745307468304',topics:[
+  ['I. Psicometria: enquadramento na Psicologia e na Avaliação Psicológica','m'],
+  ['II. Medir em Psicologia: níveis de medida e teoria clássica dos testes','a'],
+  ['III. Testes psicológicos: definição e classificação funcional','m'],
+  ['IV. Construção de testes: redação e análise de itens','m'],
+  ['IV. Precisão/fiabilidade: teste-reteste, formas paralelas, metades, alfa de Cronbach','a'],
+  ['IV. Validade: conteúdo, critério e construto','a'],
+  ['IV. Normas e aferição: percentis, notas z, T, QI e estaninos','a'],
+  ['V. Contextos de aplicação dos testes','b'],
+  ['VI. Ética e deontologia no uso de testes','m'],
+  ['PL: aplicação e cotação de testes representativos','a']]},
+ {id:'MT2',code:'01153237',name:'Modelos Teóricos em Psicologia II',short:'Modelos II',sem:'S1',turmas:'PL1, T1',color:'#f97316',link:BASE+'30765745307488491',topics:[
+  ['1. Psicanálise: modelo topográfico (inconsciente, pré-consciente, consciente)','a'],
+  ['1. Psicanálise: modelo estrutural (Id, Ego, Superego) e mecanismos de defesa','a'],
+  ['1. Psicanálise: desenvolvimento psicossexual e outros conceitos freudianos','m'],
+  ['2. Terapia Centrada no Cliente: edifício conceptual e tendência atualizante','a'],
+  ['2. Condições facilitadoras: empatia, aceitação incondicional, congruência','a'],
+  ['3. Modelo Sistémico: fundamentos teóricos e epistemológicos (TGS, cibernética)','a'],
+  ['3. Família como sistema: homeostasia, circularidade, comunicação','m'],
+  ['4. Paradigma Construtivista: principais escolas','m'],
+  ['4. Construtivismo: pressupostos epistemológicos','m'],
+  ['5. Reflexão crítica e comparação entre modelos','a']]},
+ {id:'PEDU',code:'01153319',name:'Psicologia da Educação',short:'P. Educação',sem:'S1',turmas:'PL1, T1',color:'#22c55e',link:BASE+'30765745307504098',topics:[
+  ['1. Conceito, foco de estudo e atuação da psicologia da educação','b'],
+  ['2. Enquadramento histórico: passado, presente e futuro','b'],
+  ['3. Teorias comportamentais da aprendizagem','a'],
+  ['4. Teorias cognitivas da aprendizagem','a'],
+  ['5. Teorias sociocognitivas da aprendizagem e motivação','a'],
+  ['6. Abordagens construtivistas ao ensino-aprendizagem','a'],
+  ['7. Abordagens desenvolvimentistas-contextualistas','m'],
+  ['8. Contextos de suporte: família, escola e grupo de pares','m'],
+  ['9. Diversidade sociocultural, aprendizagem e desenvolvimento','m']]},
+ {id:'PCDJ',code:'01153248',name:'Psicologia do Comportamento Desviante e da Justiça',short:'Desviante & Justiça',sem:'S1',turmas:'PL1, T1',color:'#e11d48',link:BASE+'30765745307518019',topics:[
+  ['1. Enquadramento concetual e evolução histórica','m'],
+  ['2. Perspetivas sociológicas: anomia, associação diferencial, rotulagem','a'],
+  ['2. Perspetivas sociológicas: controlo social e teorias da tensão','m'],
+  ['3. Perspetivas psicológicas do comportamento desviante','a'],
+  ['4. Psiquiatria, comportamento desviante e psicologia da justiça','a'],
+  ['5. Intervenção e prática baseada na evidência (EBP)','a'],
+  ['6. Comportamento desviante e psicologia da justiça em Portugal','m']]},
+ {id:'PSOC',code:'01153274',name:'Psicologia Social',short:'P. Social',sem:'S1',turmas:'T1',reins:true,color:'#ca8a04',link:BASE+'30765745307534316',topics:[
+  ['Introdução à Psicologia Social','m'],
+  ['O grupo na Psicologia Social','a'],
+  ['Influência social: conformismo, obediência, influência minoritária','a'],
+  ['Atribuição causal','a'],
+  ['Atitudes: estrutura, medida e relação atitude-comportamento','a'],
+  ['Identidade social e relações intergrupais','a'],
+  ['O papel do psicólogo social: domínios e contextos de atuação','b']]},
+ {id:'PP1',code:'01154029',name:'Psicopatologia I',short:'Psicopatologia I',sem:'S1',turmas:'PL1, T1',color:'#14b8a6',link:BASE+'30765745307548010',topics:[
+  ['A. Fundamentos: normal vs. patológico e modelos explicativos','a'],
+  ['A. Sistemas de classificação: DSM-5 e CID','a'],
+  ['A. Semiologia e exame do estado mental','a'],
+  ['B. Perturbações de ansiedade','a'],
+  ['B. Perturbações depressivas e bipolares','a'],
+  ['B. Espetro da esquizofrenia e outras perturbações psicóticas','a'],
+  ['B. Perturbações obsessivo-compulsivas e relacionadas com trauma','m'],
+  ['B. Perturbações da personalidade','m'],
+  ['B. Outros quadros (alimentares, uso de substâncias, …)','m'],
+  ['C. O outro lado da psicopatologia','b']]},
+ {id:'AVP',code:'01153252',name:'Avaliação da Personalidade',short:'Aval. Personalidade',sem:'S2',turmas:'T1',color:'#6366f1',link:BASE+'30765745307561538',topics:[
+  ['I. Conceitos-chave','a'],
+  ['II. Técnicas objetivas/de base empírica: inventários de personalidade','a'],
+  ['II. Clínica das técnicas objetivas: interpretação e relatório','m'],
+  ['III. Técnicas projetivas: fundamentos','a'],
+  ['III. Rorschach','a'],
+  ['III. TAT e outras técnicas temáticas e gráficas','m']]},
+ {id:'DG',code:'01153215',name:'Dinâmicas de Grupo',short:'Dinâmicas Grupo',sem:'S2',turmas:'T1',color:'#65a30d',link:BASE+'30765745307574951',topics:[
+  ['1. Dinâmica de grupos — a teoria (Lewin e principais modelos)','a'],
+  ['1. Estrutura do grupo: normas, papéis, estatuto, coesão','a'],
+  ['2. Dinâmica de grupos — o processo: desenvolvimento e fases do grupo','a'],
+  ['2. Comunicação, liderança e tomada de decisão em grupo','m'],
+  ['3. Dinâmicas de grupo — a prática: técnicas e dinamização','m']]},
+ {id:'ETI',code:'01153347',name:'Ética e Deontologia',short:'Ética',sem:'S2',turmas:'T1',color:'#a855f7',link:BASE+'30765745307587982',topics:[
+  ['A. Ética básica: conceitos, definições e modelos teóricos','a'],
+  ['B. Processos de tomada de decisão ética','a'],
+  ['C. Exercício da psicologia e raciocínio ético (Código Deontológico da OPP)','a'],
+  ['C. Consentimento informado, confidencialidade e sigilo','a'],
+  ['D. Ética aplicada: dilemas e casos','m']]},
+ {id:'IAP',code:'01153989',name:'Introdução à Avaliação Psicológica',short:'Intro Avaliação',sem:'S2',turmas:'PL1, T1',reins:true,color:'#06b6d4',link:BASE+'30765745307602554',topics:[
+  ['I. Enquadramento da Avaliação Psicológica na Psicologia','m'],
+  ['II. AP: evolução, definições, fases e funções','a'],
+  ['III. A AP na prática: papéis e contextos','m'],
+  ['IV. Ética e deontologia em AP','a'],
+  ['V. Principais técnicas e instrumentos de AP','a'],
+  ['VI. AP e plano de intervenção','m'],
+  ['VII. Relatório de AP e entrevista de devolução','a'],
+  ['PL I. A AP como processo comunicacional e relacional','m'],
+  ['PL II. Técnicas e instrumentos em AP','m'],
+  ['PL III. O Relatório de Avaliação Psicológica (prática)','a']]},
+ {id:'MT1',code:'01153190',name:'Modelos Teóricos em Psicologia I',short:'Modelos I',sem:'S2',turmas:'PL1, T1',reins:true,color:'#fb923c',link:BASE+'30765745307622504',topics:[
+  ['Modelos comportamentais','a'],
+  ['Modelos cognitivos de processamento de informação','a'],
+  ['Modelos cognitivo-comportamentais de 3.ª geração','a'],
+  ['Implicações práticas: técnicas, estratégias e intervenções','m'],
+  ['Continuidades e descontinuidades epistemológicas dos modelos cognitivos','m']]},
+ {id:'PCS',code:'01153325',name:'Psicologia Clínica e da Saúde',short:'Clínica & Saúde',sem:'S2',turmas:'T1',color:'#10b981',link:BASE+'30765745307635530',topics:[
+  ['Psicologia clínica: perspetiva idiográfica e diferenças individuais','m'],
+  ['Saúde mental: conceitos de normalidade e de patologia','m'],
+  ['Avaliação clínica: relação, entrevista, testes e comunicação de resultados','a'],
+  ['Psicoterapia: definição e modelo geral do processo psicoterapêutico','a'],
+  ['Abordagens psicoterapêuticas: dinâmica, cognitivo-comportamental, humanista, positiva, familiar, comunitária','a'],
+  ['Comparação de métodos, eficácia e fatores que influenciam os resultados','m'],
+  ['Psicologia da saúde: promoção da saúde, prevenção e intervenção na doença','a'],
+  ['Comportamento e doença; stress, doença e coping','a']]},
+ {id:'PTO',code:'01153336',name:'Psicologia do Trabalho e das Organizações',short:'PTO',sem:'S2',turmas:'T1',color:'#3b82f6',link:BASE+'30765745307648353',topics:[
+  ['Módulo I: Conceitos base','b'],
+  ['Módulo II: Psicologia do Trabalho e das Organizações','m'],
+  ['Módulo III: Análise de funções / postos de trabalho','a'],
+  ['Módulo IV: Motivação para o trabalho','a'],
+  ['Módulo V: Aprendizagem e treino no trabalho','m'],
+  ['Módulo VI: Avaliação do desempenho','a'],
+  ['Módulo VII: Stresse no trabalho e saúde ocupacional','a'],
+  ['Módulo VIII: Seleção de pessoal: recrutamento e avaliação','a'],
+  ['Módulo IX: Liderança nas organizações','a'],
+  ['Módulo X: Equipas eficazes','m'],
+  ['Módulo XI: Mudanças na natureza do trabalho','b'],
+  ['Módulo XII: O psicólogo do trabalho: papéis e métodos','m']]},
+ {id:'PP2',code:'01154035',name:'Psicopatologia II',short:'Psicopatologia II',sem:'S2',turmas:'T1',color:'#0f766e',link:BASE+'30765745307661464',topics:[
+  ['1. Modelos de compreensão da psicopatologia da criança e do adolescente','a'],
+  ['2. Sofrimento psíquico precoce e linguagem dos sintomas','m'],
+  ['3. Psicopatologia do lactente e da criança pequena','m'],
+  ['4. Perturbações de expressão somática (funcionais)','m'],
+  ['5. Perturbações do comportamento','a'],
+  ['6. Sexualidade e questões de género','m'],
+  ['7. Perturbações do desenvolvimento intelectual','a'],
+  ['8. Perturbações obsessivo-compulsivas: tiques','m'],
+  ['9. Grandes agrupamentos nosográficos','a']]}
+];
+
+/* ---------------- helpers ---------------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const parse=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const addDays=(s,n)=>{const d=parse(s);d.setDate(d.getDate()+n);return ymd(d)};
+const diffDays=(a,b)=>Math.round((parse(b)-parse(a))/864e5);
+const todayStr=()=>ymd(new Date());
+const mondayOf=s=>{const d=parse(s);d.setDate(d.getDate()-((d.getDay()+6)%7));return ymd(d)};
+const dow=s=>(parse(s).getDay()+6)%7;
+const fmt=s=>{const d=parse(s);return pad(d.getDate())+'/'+pad(d.getMonth()+1)};
+const fmtFull=s=>fmt(s)+'/'+parse(s).getFullYear();
+const uid=()=>Math.random().toString(36).slice(2,9)+(Date.now()%1e6).toString(36);
+const hm=m=>`${pad(Math.floor(m/60))}:${pad(Math.round(m%60))}h`;
+const parseHM=s=>{const m=String(s||'').trim().replace(/h$/i,'').match(/^(\d{1,3}):([0-5]\d)$/);return m?(+m[1])*60+(+m[2]):null};
+const pct=(a,b)=>b?Math.round(a/b*100):0;
+const accCls=p=>p<70?'r':(p<=80?'y':'g');
+const accMsg=p=>p<70?'Abaixo de 70% — rever o conteúdo':(p<=80?'Entre 70% e 80% — consolidar':'Acima de 80% — bom desempenho');
+const THEME_BASE={areia:[247,243,234,'#ede8dc'],ardosia:[238,243,247,'#e3eaf1'],noturno:[36,44,59,'#191f2a']};
+const curTheme=()=>(S&&S.ui&&THEME_BASE[S.ui.theme])?S.ui.theme:'areia';
+const tint=(h,a=.18)=>{const tb=THEME_BASE[curTheme()],k=curTheme()==='noturno'?Math.min(.42,a*1.45):a,n=parseInt(String(h||'#94a3b8').slice(1),16),m=(b,c)=>Math.round(b*(1-k)+c*k);return `rgb(${m(tb[0],(n>>16)&255)},${m(tb[1],(n>>8)&255)},${m(tb[2],n&255)})`};
+function applyTheme(){const th=curTheme();document.documentElement.dataset.theme=th;document.body.dataset.theme=th;const mt=$('#metaTheme');if(mt)mt.content=THEME_BASE[th][3];const ts=$('#themeSel');if(ts){ts.value=th;syncSelBtn(ts)}}
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)};
+
+/* ---------------- state ---------------- */
+let S;
+function defaultState(){
+ const st={v:1,
+  settings:{maxPerDay:3,hoursPerDay:'4:00–4:30',blockMin:85,
+   sems:{S1:{label:'1.º semestre',start:'2026-12-07',end:'2027-01-10',revision:true,conflicts:[['ITP','PP1']]},
+         S2:{label:'2.º semestre',start:'2027-02-15',end:'2027-06-13',revision:true,conflicts:[['AVP','IAP']]}}},
+  subjects:[],topics:[],cards:[],logs:[],
+  ui:{tab:'plan',sem:'S1',week:null,view:'days',cal:null,theme:'areia'}};
+ SEED.forEach(s=>{
+  st.subjects.push({id:s.id,code:s.code,name:s.name,short:s.short,sem:s.sem,turmas:s.turmas,reins:!!s.reins,color:s.color,link:s.link,exam:s.sem==='S1'?'2027-01-11':'2027-06-14',examOk:false});
+  s.topics.forEach((t,i)=>st.topics.push({id:uid(),subj:s.id,title:t[0],imp:{a:'alta',m:'media',b:'baixa'}[t[1]],order:i}));
+ });
+ return st;
+}
+function save(){try{localStorage.setItem(LS_KEY,JSON.stringify(S))}catch(e){}}
+function load(){
+ try{const raw=localStorage.getItem(LS_KEY);if(raw){const o=JSON.parse(raw);if(o&&o.subjects&&o.cards){S=o;return}}}catch(e){}
+ S=defaultState();generate('S1');generate('S2');S.ui.week=currentWeekIdx('S1');save();
+}
+const subjOf=id=>id==='geral'?GERAL:(S.subjects.find(s=>s.id===id)||GERAL);
+const semSubjects=sem=>S.subjects.filter(s=>s.sem===sem);
+const topicsOf=id=>S.topics.filter(t=>t.subj===id).sort((a,b)=>a.order-b.order);
+function semWeeks(sem){const c=S.settings.sems[sem];const start=mondayOf(c.start);const n=Math.max(1,Math.ceil((diffDays(start,c.end)+1)/7));return{start,n,end:addDays(start,n*7-1)}}
+function currentWeekIdx(sem){const{start,n}=semWeeks(sem);const d=diffDays(start,todayStr());return Math.min(n-1,Math.max(0,Math.floor(d/7)))}
+function weekOf(sem,date){const{start}=semWeeks(sem);return Math.floor(diffDays(start,date)/7)}
+function isRevWeek(sem,w){const c=S.settings.sems[sem];const{n}=semWeeks(sem);return c.revision&&n>1&&w===n-1}
+
+/* ---------------- gerador do planeamento ----------------
+   Seg–Sex: até N UCs/dia (por defeito 3). Sábado: N-1 UCs + treino de respostas de desenvolvimento.
+   Domingo: mini-simulado + revisão. Última semana: só revisão. Pares em conflito nunca no mesmo dia.
+   Cada UC aparece TODAS as semanas (ciclo semanal). Tópicos de relevância alta ganham um 2.º cartão
+   de consolidação (questões + revisão) colocado depois do tópico seguinte (espaçamento). */
+function placeSubjects(ids,chunk,cap,conflict){
+ const res={};ids.forEach(i=>res[i]=[]);
+ const C=cap.reduce((a,b)=>a+b,0);
+ if(!C){ids.forEach(i=>res[i]=[6]);return res}
+ const k={};ids.forEach(i=>k[i]=1);let rem=C-ids.length;
+ while(rem>0){let best=null,bv=-1;ids.forEach(i=>{const L=chunk[i].length;if(k[i]<L&&k[i]<6){const v=L/k[i];if(v>bv){bv=v;best=i}}});if(!best)break;k[best]++;rem--}
+ const load=[0,0,0,0,0,0],on=[[],[],[],[],[],[]];
+ const order=[...ids].sort((a,b)=>k[b]-k[a]);
+ const tokens=[];for(let r=0;r<6;r++)order.forEach(i=>{if(k[i]>r)tokens.push(i)});
+ const pick=(i,strict)=>{let best=-1,bs=-1e9;for(let d=0;d<6;d++){
+   if(on[d].includes(i))continue;
+   if(strict){if(cap[d]===0||load[d]>=cap[d])continue;if(on[d].some(j=>conflict(i,j)))continue}
+   const dist=res[i].length?Math.min(...res[i].map(x=>Math.abs(x-d))):7;
+   const sc=dist*10-load[d]*2-(on[d].some(j=>conflict(i,j))?100:0)-(cap[d]===0?200:0)-(load[d]>=cap[d]?50:0);
+   if(sc>bs){bs=sc;best=d}}return best};
+ tokens.forEach(i=>{let d=pick(i,true);if(d<0&&!res[i].length)d=pick(i,false);if(d<0)return;res[i].push(d);on[d].push(i);load[d]++});
+ return res;
+}
+function generate(sem){
+ const cfg=S.settings.sems[sem];const{start,n}=semWeeks(sem);
+ const rev=cfg.revision&&n>1;const W=rev?n-1:n;
+ const subs=semSubjects(sem);const max=+S.settings.maxPerDay||3;const today=todayStr();
+ const conf=cfg.conflicts||[];
+ const conflict=(a,b)=>conf.some(p=>(p[0]===a&&p[1]===b)||(p[0]===b&&p[1]===a));
+ S.cards=S.cards.filter(c=>c.sem!==sem);
+ let ord=0;
+ const mk=(date,subj,o)=>S.cards.push(Object.assign({id:uid(),sem,date,subj,topicId:null,title:'',kind:'estudo',imp:'media',status:'todo',method:'',ord:ord++},o));
+ const capFor=wk=>[0,1,2,3,4,5].map(d=>addDays(wk,d)<today?0:(d===5?Math.max(1,max-1):max));
+ const tasks={};
+ subs.forEach(s=>{const L=[];let pend=null;
+  if(s.reins)L.push({kind:'pratica',title:'Rever avaliação anterior e lista de erros (reinscrição)',imp:'alta'});
+  topicsOf(s.id).forEach(t=>{L.push({kind:'estudo',title:t.title,imp:t.imp,topicId:t.id});
+   if(pend){L.push(pend);pend=null}
+   if(t.imp==='alta')pend={kind:'consolidacao',title:'Questões + revisão: '+t.title,imp:'alta',topicId:t.id}});
+  if(pend)L.push(pend);tasks[s.id]=L});
+ const place=(wk,chunk)=>{const days=placeSubjects(subs.map(s=>s.id),chunk,capFor(wk),conflict);
+  subs.forEach(s=>{const ds=days[s.id].sort((a,b)=>a-b),c=chunk[s.id];if(!ds.length)ds.push(6);
+   ds.forEach((d,i)=>{const a=Math.floor(c.length*i/ds.length),b=Math.floor(c.length*(i+1)/ds.length);c.slice(a,b).forEach(t=>mk(addDays(wk,d),s.id,t))})})};
+ for(let w=0;w<W;w++){
+  const wk=addDays(start,w*7);const chunk={};
+  subs.forEach(s=>{const L=tasks[s.id],k=L.length;let c=L.slice(Math.floor(k*w/W),Math.floor(k*(w+1)/W));
+   if(!c.length)c=[{kind:'revisao',title:'Revisão ativa + questões dos tópicos já estudados',imp:'media'}];chunk[s.id]=c});
+  place(wk,chunk);
+  if(addDays(wk,5)>=today)mk(addDays(wk,5),'geral',{kind:'pratica',title:'Treino de respostas de desenvolvimento (estilo exame) + casos práticos das PL',imp:'media'});
+  mk(addDays(wk,6),'geral',{kind:'simulado',title:'Mini-simulado das UCs da semana (60–90 min, sem consulta)',imp:'alta'});
+  mk(addDays(wk,6),'geral',{kind:'revisao',title:'Revisão semanal: cartões em "Revisar" + erros das questões',imp:'media'});
+ }
+ if(rev){
+  const wk=addDays(start,W*7);const C=capFor(wk).reduce((a,b)=>a+b,0);const two=C>=subs.length*2;const chunk={};
+  subs.forEach(s=>{chunk[s.id]=two?[{kind:'revisao',title:'Revisão final (1/2): tópicos de relevância alta + resumos',imp:'alta'},{kind:'revisao',title:'Revisão final (2/2): tópicos de relevância média/baixa + caderno de erros',imp:'media'}]:[{kind:'revisao',title:'Revisão final: tópicos de relevância alta + caderno de erros',imp:'alta'}]});
+  place(wk,chunk);
+  mk(addDays(wk,5),'geral',{kind:'simulado',title:'Simulado geral escrito em condições de exame',imp:'alta'});
+  mk(addDays(wk,6),'geral',{kind:'revisao',title:'Revisão leve dos resumos + descanso ativo',imp:'media'});
+  mk(addDays(wk,6),'geral',{kind:'pratica',title:'Confirmar datas, salas e regras dos exames no Inforestudante',imp:'baixa'});
+ }
+}
+
+/* ---------------- header: calendário + contagem ---------------- */
+function nextExams(){const t=todayStr();return S.subjects.filter(s=>s.exam&&s.exam>=t).sort((a,b)=>a.exam.localeCompare(b.exam)||a.name.localeCompare(b.name))}
+function renderHero(){
+ const t=todayStr();
+ if(!S.ui.cal)S.ui.cal=t.slice(0,7);
+ const [cy,cm]=S.ui.cal.split('-').map(Number);
+ const first=ymd(new Date(cy,cm-1,1));const gs=mondayOf(first);
+ const plan=semWeeks(S.ui.sem);
+ let cells=DOW.map(d=>`<div class="dh">${d[0]}</div>`).join('');
+ for(let i=0;i<42;i++){const d=addDays(gs,i);const dd=parse(d);
+  if(i===35&&dd.getMonth()!==cm-1)break;
+  const kd=KEY_DATES.find(k=>d>=k.from&&d<=k.to&&k.type!=='aulas');
+  const ex=S.subjects.filter(s=>s.exam===d);
+  const cls=['d',dd.getMonth()!==cm-1?'out':'',d===t?'today':'',kd?kd.type:'',(d>=plan.start&&d<=plan.end)?'plan':''].join(' ');
+  const title=[kd?kd.label:'',...ex.map(s=>'Exame: '+s.name+(s.examOk?'':' (provisório)'))].filter(Boolean).join(' · ');
+  cells+=`<div class="${cls}" title="${esc(title)}">${dd.getDate()}${ex.length?`<span class="dots">${ex.slice(0,4).map(s=>`<i style="background:${s.color}"></i>`).join('')}</span>`:''}</div>`}
+ const ne=nextExams();const nx=ne[0];
+ let countHTML;
+ if(nx){const days=diffDays(t,nx.exam);const same=ne.filter(s=>s.exam===nx.exam);
+  countHTML=`<div class="lbl">Contagem decrescente para o próximo exame</div>
+   <div style="display:flex;align-items:baseline;gap:10px"><span class="big">${days}</span><span class="lbl">${days===1?'dia':'dias'}</span></div>
+   <div class="exam">${same.length>2?`${same.length} UCs nesta data`:esc(same.map(s=>s.name).join(' · '))}</div>
+   ${same.length>2?`<div class="chips" style="margin-top:0">${same.map(s=>`<span class="chip" style="background:${tint(s.color)}" title="${esc(s.name)}">${esc(s.short)}</span>`).join('')}</div>`:''}
+   <div class="lbl">${DOWL[dow(nx.exam)]}, ${fmtFull(nx.exam)} ${same.some(s=>!s.examOk)?'<span class="prov">· data provisória (início da época) — confirme no separador UCs</span>':''}</div>
+   <div class="chips">${ne.filter(s=>s.exam!==nx.exam).slice(0,4).map(s=>`<span class="chip" style="background:${tint(s.color)}" title="${esc(s.name)}"><i style="width:6px;height:6px;border-radius:50%;background:${s.color};display:inline-block"></i>${esc(s.short)} · ${fmt(s.exam)}</span>`).join('')}</div>`}
+ else countHTML=`<div class="lbl">Sem exames futuros definidos.</div><div class="muted small">Defina as datas no separador “Unidades curriculares”.</div>`;
+ const keyHTML=KEY_DATES.map(k=>`<div class="${k.to<t?'past':''}"><span>${esc(k.label)}</span><span>${k.from===k.to?fmt(k.from):fmt(k.from)+'–'+fmt(k.to)}</span></div>`).join('');
+ $('#hero').innerHTML=`
+  <div class="panel"><div class="cal-head"><button class="btn sm" data-act="calPrev">‹</button><h4>${MONTHS[cm-1]} ${cy}</h4><button class="btn sm" data-act="calNext">›</button></div>
+   <div class="cal-grid">${cells}</div>
+   <div class="legend"><span><b style="background:var(--cal-ex)"></b>Época normal</span><span><b style="background:var(--cal-rec)"></b>Recurso</span><span><b style="background:var(--cal-fer)"></b>Férias</span><span><b style="background:var(--cal-pl);height:3px"></b>Plano ativo</span></div></div>
+  <div class="panel count">${countHTML}</div>
+  <div class="panel keyp"><h4 style="font-size:14px;margin-bottom:8px">Calendário escolar 2026/27</h4><div class="keyd">${keyHTML}</div></div>`;
+ $('#tabs').innerHTML=TABS.map(([k,l])=>`<button class="tab ${S.ui.tab===k?'on':''}" data-act="tab" data-v="${k}">${l}</button>`).join('');
+}
+
+/* ---------------- componentes ---------------- */
+const subjTag=s=>`<span class="tag subj" style="background:${tint(s.color)}" title="${esc(s.name)}"><i style="background:${s.color}"></i>${esc(s.short)}</span>`;
+const impTag=i=>`<span class="tag imp-${i}" title="Relevância estimada">${i==='alta'?'▲':i==='media'?'●':'▼'} ${IMP[i]}</span>`;
+const semToggle=()=>`<div class="seg">${['S1','S2'].map(k=>`<button class="${S.ui.sem===k?'on':''}" data-act="sem" data-v="${k}">${S.settings.sems[k].label}</button>`).join('')}</div>`;
+function cardHTML(c,showDate){
+ const s=subjOf(c.subj);
+ return `<div class="card ${c.status==='finalizado'?'done':''}" draggable="true" data-id="${c.id}" style="--c:${s.color}">
+  <div class="card-top">${subjTag(s)}${impTag(c.imp)}<span class="kind">${KIND[c.kind]||''}</span><button class="ico" data-act="editCard" data-id="${c.id}" title="Editar">✎</button><button class="ico" data-act="delCard" data-id="${c.id}" title="Excluir">🗑</button></div>
+  <div class="card-title">${esc(c.title)}</div>
+  ${showDate?`<div class="card-date">${DOW[dow(c.date)]} · ${fmt(c.date)}</div>`:''}
+  <div class="card-ctrl">
+   <select class="st-${c.status}" data-chg="status" data-id="${c.id}" title="Estado">${ST_ORDER.map(k=>`<option value="${k}" ${c.status===k?'selected':''}>${STATUS[k]}</option>`).join('')}</select>
+   <select data-chg="method" data-id="${c.id}" title="Como pretende concluir">${['',...METHODS].map(m=>`<option value="${m}" ${c.method===m?'selected':''}>${m||'Concluir via…'}</option>`).join('')}</select>
+  </div></div>`;
+}
+const sortCards=a=>a.sort((x,y)=>x.date.localeCompare(y.date)||(x.subj==='geral')-(y.subj==='geral')||x.ord-y.ord);
+
+/* ---------------- 1) planeamento semanal ---------------- */
+function renderPlan(){
+ const sem=S.ui.sem;const{start,n}=semWeeks(sem);
+ if(S.ui.week==null||S.ui.week>=n)S.ui.week=currentWeekIdx(sem);
+ const w=S.ui.week;const wk=addDays(start,w*7),we=addDays(wk,6);const t=todayStr();
+ const cards=sortCards(S.cards.filter(c=>c.sem===sem&&c.date>=wk&&c.date<=we));
+ const subCards=cards.filter(c=>c.subj!=='geral');
+ const fin=cards.filter(c=>c.status==='finalizado').length;
+ const mins=S.logs.filter(l=>l.date>=wk&&l.date<=we).reduce((a,l)=>a+l.min,0);
+ const studyDays=[0,1,2,3,4,5].filter(d=>addDays(wk,d)>=t||wk>t).length;
+ const per={};subCards.forEach(c=>{per[c.subj]=per[c.subj]||{n:0,f:0};per[c.subj].n++;if(c.status==='finalizado')per[c.subj].f++});
+ const sub=Array.from({length:n},(_,i)=>{const a=addDays(start,i*7);const cur=t>=a&&t<=addDays(a,6);
+  return `<button class="subtab ${i===w?'on':''} ${isRevWeek(sem,i)?'rev':''}" data-act="week" data-v="${i}">Semana ${i+1}${cur?'<span class="now" title="Semana atual"></span>':''}<small>${fmt(a)}–${fmt(addDays(a,6))}${isRevWeek(sem,i)?' · Revisão':''}</small></button>`}).join('');
+ let board='';
+ if(S.ui.view==='days'){
+  board=`<div class="days">${[0,1,2,3,4,5,6].map(d=>{const date=addDays(wk,d);const dc=cards.filter(c=>c.date===date);
+   const ucs=[...new Set(dc.filter(c=>c.subj!=='geral').map(c=>c.subj))];
+   const lbl=d===6?'Simulado + revisão':d===5?'Até '+Math.max(1,S.settings.maxPerDay-1)+' UCs + prática':`${ucs.length} UC${ucs.length===1?'':'s'} · ~${S.settings.hoursPerDay}h`;
+   return `<div class="col ${date===t?'today':''} ${date<t?'past':''}" data-drop-date="${date}">
+    <div class="col-h"><h4>${DOWL[d]} <small>${fmt(date)}</small></h4><button class="addmini" data-act="addCard" data-date="${date}" title="Adicionar tópico neste dia">＋</button></div>
+    <div class="col-sub">${lbl} · ${dc.filter(c=>c.status==='finalizado').length}/${dc.length} feitos</div>
+    ${dc.length?dc.map(c=>cardHTML(c,false)).join(''):'<div class="empty">Arraste tópicos para aqui</div>'}</div>`}).join('')}</div>`;
+ }else{
+  board=`<div class="kan">${ST_ORDER.map(st=>{const sc=cards.filter(c=>c.status===st);
+   return `<div class="col" data-drop-status="${st}"><div class="col-h"><h4>${STATUS[st]}</h4><small>${sc.length}</small></div>
+    ${sc.length?sc.map(c=>cardHTML(c,true)).join(''):'<div class="empty">Arraste cartões para aqui</div>'}</div>`}).join('')}</div>`;
+ }
+ $('#view').innerHTML=`
+  <div class="bar"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${semToggle()}
+   <div class="seg"><button class="${S.ui.view==='days'?'on':''}" data-act="view" data-v="days">▦ Dias da semana</button><button class="${S.ui.view==='kanban'?'on':''}" data-act="view" data-v="kanban">☰ Kanban</button></div></div>
+   <div style="display:flex;gap:6px"><button class="btn" data-act="today">Hoje</button><button class="btn pri" data-act="addCard">＋ Adicionar tópico</button></div></div>
+  <div class="subtabs">${sub}</div>
+  <div class="weekinfo">
+   <div class="panel"><div class="row"><h4 style="font-size:15px">Semana ${w+1}${isRevWeek(sem,w)?' · Revisão final':''}</h4><span class="muted small">${fmtFull(wk)} – ${fmtFull(we)}</span></div>
+    <div class="prog mt"><i style="width:${pct(fin,cards.length)}%"></i></div>
+    <div class="kpi"><div><b>${pct(fin,cards.length)}%</b>concluído</div><div><b>${fin}/${cards.length}</b>cartões</div><div><b>${hm(mins)}</b>registado</div><div><b>${studyDays*4}–${Math.round(studyDays*4.5)}h</b>meta (seg–sáb)</div></div></div>
+   <div class="panel"><h4 style="font-size:14px;margin-bottom:8px">Metas semanais por UC</h4>
+    <div class="goals">${Object.keys(per).length?semSubjects(sem).filter(s=>per[s.id]).map(s=>`<span class="chip" style="background:${tint(s.color)};padding:4px 8px" title="${esc(s.name)}"><i style="width:7px;height:7px;border-radius:50%;background:${s.color};display:inline-block"></i>${esc(s.short)} · ${per[s.id].f}/${per[s.id].n}${per[s.id].f===per[s.id].n?' ✓':''}</span>`).join(''):'<span class="muted small">Sem tópicos nesta semana.</span>'}</div>
+    <div class="muted small mt">Regras: no máximo ${S.settings.maxPerDay} UCs por dia · sábado com treino de respostas de desenvolvimento · domingo para simulado e revisão${(S.settings.sems[sem].conflicts||[]).map(p=>` · <b>${esc(subjOf(p[0]).short)}</b> e <b>${esc(subjOf(p[1]).short)}</b> nunca no mesmo dia`).join('')}.</div></div>
+  </div>
+  ${board}`;
+}
+
+/* ---------------- 2) ciclos ---------------- */
+function subjStats(sem){
+ return semSubjects(sem).map(s=>{
+  const tp=topicsOf(s.id);const cnt={alta:0,media:0,baixa:0};tp.forEach(t=>cnt[t.imp]++);
+  const cs=S.cards.filter(c=>c.subj===s.id&&c.sem===sem);
+  const sd=new Set(cs.map(c=>c.date)).size;
+  const score=tp.length?tp.reduce((a,t)=>a+IMP_W[t.imp],0)/tp.length:0;
+  const prio=score+(s.reins?.4:0);
+  return{s,tp,cnt,cs,sd,score,prio,label:prio>=2.55?'alta':prio>=2.1?'media':'baixa',hours:sd*S.settings.blockMin/60}});
+}
+function renderCiclos(){
+ const sem=S.ui.sem;const{start,n}=semWeeks(sem);const st=subjStats(sem).sort((a,b)=>b.prio-a.prio);
+ const totH=st.reduce((a,x)=>a+x.hours,0)||1;
+ const rows=st.map((x,i)=>`<tr><td>${i+1}</td><td>${subjTag(x.s)} <span style="margin-left:6px">${esc(x.s.name)}</span> ${x.s.reins?'<span class="tag reins">Reinscrição</span>':''}</td>
+  <td>${impTag(x.label)}</td><td><span class="imp-alta tag">${x.cnt.alta}</span> <span class="imp-media tag">${x.cnt.media}</span> <span class="imp-baixa tag">${x.cnt.baixa}</span></td>
+  <td>${x.sd}</td><td>${x.hours.toFixed(1)}h</td><td style="min-width:120px"><div class="prog"><i style="width:${Math.round(x.hours/totH*100)}%;background:${x.s.color}"></i></div><span class="small muted">${Math.round(x.hours/totH*100)}%</span></td></tr>`).join('');
+ let grid='';
+ for(let w=0;w<n;w++){const wk=addDays(start,w*7);
+  grid+=`<tr><td><b class="display">S${w+1}</b><div class="small muted">${fmt(wk)}${isRevWeek(sem,w)?'<br>Revisão':''}</div></td>${[0,1,2,3,4,5,6].map(d=>{const date=addDays(wk,d);
+   const ids=[...new Set(S.cards.filter(c=>c.sem===sem&&c.date===date).map(c=>c.subj))];
+   return `<td><div class="chips">${ids.map(id=>{const s=subjOf(id);const k=S.cards.filter(c=>c.sem===sem&&c.date===date&&c.subj===id).length;return `<span class="chip" style="background:${tint(s.color,.18)}" title="${esc(s.name)}">${esc(s.short)}${k>1?' ×'+k:''}</span>`}).join('')||'<span class="small muted">—</span>'}</div></td>`}).join('')}</tr>`}
+ const cf=S.settings.sems[sem].conflicts||[];
+ $('#view').innerHTML=`
+  <div class="bar">${semToggle()}<button class="btn" data-act="settings">⚙ Ajustar regras do ciclo</button></div>
+  <div class="grid2">
+   <div class="panel"><h3 style="font-size:16px;margin-bottom:8px">Como funciona o ciclo semanal</h3>
+    <div class="note">
+     <b>Segunda a sexta:</b> até ${S.settings.maxPerDay} UCs por dia, sem horário fixo. Cada UC ≈ 1 bloco de ${S.settings.blockMin} min (total ≈ ${S.settings.hoursPerDay}h/dia). Comece pela UC mais exigente, faça pausas de 10–15 min entre blocos.<br>
+     <b>Sábado:</b> ${Math.max(1,S.settings.maxPerDay-1)} UCs + <b>treino de respostas de desenvolvimento</b> (o equivalente à “redação” do modelo original: escrever respostas no estilo dos exames).<br>
+     <b>Domingo:</b> mini-simulado das UCs da semana + revisão dos cartões em “Revisar”.<br>
+     <b>Todas as UCs aparecem todas as semanas.</b> Tópicos de relevância alta recebem um 2.º cartão de consolidação (questões + revisão), espaçado no tempo.<br>
+     ${S.settings.sems[sem].revision?'<b>Última semana:</b> só revisão + simulado geral.<br>':''}
+     ${cf.length?cf.map(p=>`<b>${esc(subjOf(p[0]).name)}</b> e <b>${esc(subjOf(p[1]).name)}</b> nunca ficam no mesmo dia (evita sobrecarga cognitiva), mas cada uma combina com outras UCs.`).join('<br>'):''}
+    </div></div>
+   <div class="panel"><h3 style="font-size:16px;margin-bottom:8px">Critério de prioridade</h3>
+    <div class="note">Todas as UCs valem <b>5 ECTS</b>, por isso o peso vem da <b>relevância estimada dos tópicos</b> (alta = 3, média = 2, baixa = 1) e de <b>+0,4 para reinscrições</b>, porque já há uma avaliação anterior para recuperar.
+     A relevância de cada tópico é uma <b>estimativa</b> baseada no programa oficial (os pontos centrais tendem a pesar mais nos exames). Ajuste-a no separador “Unidades curriculares” com base nos testes e exames anteriores da sua turma e depois regenere o plano em ⚙ Definições.</div></div>
+  </div>
+  <div class="panel mt"><h3 style="font-size:16px;margin-bottom:8px">Distribuição por UC · ${S.settings.sems[sem].label}</h3>
+   <div class="tblwrap"><table><thead><tr><th>#</th><th>Unidade curricular</th><th>Prioridade</th><th>Tópicos (A/M/B)</th><th>Dias de estudo</th><th>Horas estimadas</th><th>% da carga</th></tr></thead><tbody>${rows}</tbody></table></div></div>
+  <div class="panel mt"><h3 style="font-size:16px;margin-bottom:8px">Mapa do ciclo (UCs por dia, todas as semanas)</h3>
+   <div class="tblwrap"><table class="cyc"><thead><tr><th></th>${DOWL.map(d=>`<th>${d}</th>`).join('')}</tr></thead><tbody>${grid}</tbody></table></div></div>`;
+}
+
+/* ---------------- 3) UCs ---------------- */
+function topicStatus(t){
+ const cs=S.cards.filter(c=>c.topicId===t.id);
+ if(!cs.length)return['p-np','Não planeado'];
+ if(cs.every(c=>c.status==='finalizado'))return['p-fin','Finalizado'];
+ if(cs.some(c=>c.status==='revisar'))return['p-rev','Revisar'];
+ if(cs.some(c=>c.status!=='todo'))return['p-curso','Em curso'];
+ return['p-todo','Por iniciar'];
+}
+function renderUCs(){
+ const sem=S.ui.sem;
+ $('#view').innerHTML=`<div class="bar">${semToggle()}<span class="muted small">Ordem e conteúdos conforme as fichas-resumo oficiais das UCs. Clique em “Detalhes” para abrir a ficha no Inforestudante.</span></div>`+
+ semSubjects(sem).map(s=>{
+  const tp=topicsOf(s.id);const done=tp.filter(t=>topicStatus(t)[1]==='Finalizado').length;
+  return `<div class="subjblock" style="--c:${s.color};--cbg:${tint(s.color,.1)}">
+   <div class="subjhead"><div><h3>${esc(s.name)}</h3>
+    <div class="meta"><span>Código ${esc(s.code)}</span>·<span>Turmas ${esc(s.turmas||'')}</span>·<span>5 ECTS</span>·<span>${S.settings.sems[s.sem].label}</span>${s.reins?'<span class="tag reins">Reinscrição sem frequência obrigatória</span>':''}<a href="${esc(s.link)}" target="_blank" rel="noopener">Detalhes ↗</a></div></div>
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+     <label class="f" style="flex-direction:row;align-items:center;gap:6px">Exame <input class="inp" style="width:auto" type="date" value="${s.exam||''}" data-chg="exam" data-id="${s.id}"></label>
+     <label class="small" style="display:flex;gap:4px;align-items:center;cursor:pointer"><input type="checkbox" ${s.examOk?'checked':''} data-chg="examOk" data-id="${s.id}"> data confirmada</label>
+     <span class="pill p-fin">${done}/${tp.length} tópicos</span></div></div>
+   <div class="subjbody"><div class="tblwrap"><table><thead><tr><th style="width:34px">#</th><th>Tópico</th><th style="width:120px">Relevância</th><th>No planeamento</th><th style="width:110px">Estado</th><th style="width:70px"></th></tr></thead><tbody>
+    ${tp.map((t,i)=>{const cs=S.cards.filter(c=>c.topicId===t.id).sort((a,b)=>a.date.localeCompare(b.date));const[pc,pl]=topicStatus(t);
+     return `<tr><td class="muted">${i+1}</td><td>${esc(t.title)}</td>
+     <td><select class="inp imp-${t.imp}" style="padding:4px 6px" data-chg="timp" data-id="${t.id}">${['alta','media','baixa'].map(k=>`<option value="${k}" ${t.imp===k?'selected':''}>${IMP[k]}</option>`).join('')}</select></td>
+     <td class="small muted">${cs.map(c=>`<a href="#" data-act="goto" data-date="${c.date}" title="${KIND[c.kind]}">S${weekOf(c.sem,c.date)+1} · ${DOW[dow(c.date)]} ${fmt(c.date)}</a>`).join(', ')||'—'}</td>
+     <td><span class="pill ${pc}">${pl}</span></td>
+     <td><button class="ico" data-act="editTopic" data-id="${t.id}" title="Editar">✎</button><button class="ico" data-act="delTopic" data-id="${t.id}" title="Excluir">🗑</button></td></tr>`}).join('')}
+   </tbody></table></div><button class="btn sm mt" data-act="addTopic" data-subj="${s.id}">＋ Adicionar tópico a ${esc(s.short)}</button></div></div>`}).join('');
+}
+
+/* ---------------- 4) estatísticas ---------------- */
+function logAgg(f){const L=S.logs.filter(f);const q=L.reduce((a,l)=>a+l.q,0),e=L.reduce((a,l)=>a+l.e,0);return{min:L.reduce((a,l)=>a+l.min,0),q,e,ok:q-e,p:q?(q-e)/q*100:null}}
+const accSpan=p=>p==null?'<span class="muted">—</span>':`<span class="acc-${accCls(p)}">${p.toFixed(0)}%</span>`;
+function renderStats(){
+ const sem=S.ui.sem;const{start,n}=semWeeks(sem);const t=todayStr();
+ const all=S.cards.filter(c=>c.sem===sem);const subjC=all.filter(c=>c.subj!=='geral');
+ const fin=all.filter(c=>c.status==='finalizado').length;
+ const cw=currentWeekIdx(sem);const cwS=addDays(start,cw*7),cwE=addDays(cwS,6);
+ const wkC=all.filter(c=>c.date>=cwS&&c.date<=cwE);const wkF=wkC.filter(c=>c.status==='finalizado').length;
+ const st=subjStats(sem);const ids=new Set(st.map(x=>x.s.id));
+ const ag=logAgg(l=>ids.has(l.subj));
+ const tpAll=st.flatMap(x=>x.tp);const tpDone=tpAll.filter(tp=>topicStatus(tp)[1]==='Finalizado').length;
+ const kpi=`<div class="grid3">
+  <div class="panel"><div class="muted small">Progresso total (${S.settings.sems[sem].label})</div><div class="display" style="font-size:30px;font-weight:700">${pct(fin,all.length)}%</div><div class="prog"><i style="width:${pct(fin,all.length)}%"></i></div><div class="small muted mt">${fin}/${all.length} cartões · ${tpDone}/${tpAll.length} tópicos completos</div></div>
+  <div class="panel"><div class="muted small">Semana atual (S${cw+1})</div><div class="display" style="font-size:30px;font-weight:700">${pct(wkF,wkC.length)}%</div><div class="prog"><i style="width:${pct(wkF,wkC.length)}%;background:var(--accent)"></i></div><div class="small muted mt">${wkF}/${wkC.length} cartões · ${hm(logAgg(l=>l.date>=cwS&&l.date<=cwE).min)} registadas</div></div>
+  <div class="panel"><div class="muted small">Questões (todas as UCs do semestre)</div><div class="display" style="font-size:30px;font-weight:700">${accSpan(ag.p)}</div><div class="small muted">${ag.q} respondidas · ${ag.e} erros · ${hm(ag.min)} de estudo</div>${ag.p!=null?`<div class="accbox accbg-${accCls(ag.p)} mt small">${accMsg(ag.p)}</div>`:''}</div></div>`;
+ const board=`<div class="trello">${st.map(x=>{const s=x.s;const cs=x.cs;const f=cs.filter(c=>c.status==='finalizado').length;const a=logAgg(l=>l.subj===s.id);
+  const byImp=['alta','media','baixa'].map(k=>{const tk=x.tp.filter(tp=>tp.imp===k);const d=tk.filter(tp=>topicStatus(tp)[1]==='Finalizado').length;return `<div class="row">${impTag(k)}<span>${d}/${tk.length}</span></div>`}).join('');
+  const days=s.exam?diffDays(t,s.exam):null;
+  return `<div class="tcol"><div class="tcol-h" style="--c:${s.color}"><h4>${esc(s.name)}</h4><div class="row small muted"><span>${s.reins?'<span class="tag reins">Reinscrição</span>':'5 ECTS'}</span><span>${days!=null&&days>=0?`exame em ${days} d`:''}</span></div>
+    <div class="prog mt"><i style="width:${pct(f,cs.length)}%;background:${s.color}"></i></div><div class="row small"><b>${pct(f,cs.length)}%</b><span class="muted">${f}/${cs.length} cartões</span></div></div>
+   <div class="tcard"><h5>Estado</h5>${ST_ORDER.map(k=>`<div class="row"><span>${STATUS[k]}</span><b>${cs.filter(c=>c.status===k).length}</b></div>`).join('')}</div>
+   <div class="tcard"><h5>Tópicos concluídos por relevância</h5>${byImp}</div>
+   <div class="tcard"><h5>Tempo e questões</h5><div class="row"><span>Tempo</span><b>${hm(a.min)}</b></div><div class="row"><span>Questões</span><b>${a.q}</b></div><div class="row"><span>Erros</span><b>${a.e}</b></div><div class="row"><span>% acertos</span>${accSpan(a.p)}</div></div>
+   <div class="tcard"><h5>Concluído via</h5>${METHODS.map(m=>`<div class="row"><span>${m}</span><b>${cs.filter(c=>c.status==='finalizado'&&c.method===m).length}</b></div>`).join('')}</div></div>`}).join('')}</div>`;
+ const weeks=Array.from({length:n},(_,i)=>{const a=addDays(start,i*7),b=addDays(a,6);const c=all.filter(x=>x.date>=a&&x.date<=b);const f=c.filter(x=>x.status==='finalizado').length;
+  return `<div class="row" style="gap:12px"><span style="width:120px" class="small"><b>S${i+1}</b> ${fmt(a)}${i===cw?' · atual':''}</span><div class="prog" style="flex:1"><i style="width:${pct(f,c.length)}%;background:${i===cw?'var(--accent)':'var(--pri)'}"></i></div><span class="small muted" style="width:70px;text-align:right">${f}/${c.length}</span></div>`}).join('');
+ const inc=st.map(x=>{const tot=x.tp.length||1;return `<div style="margin-bottom:9px"><div class="row small"><span>${subjTag(x.s)}</span><span class="muted">${x.cnt.alta} alta · ${x.cnt.media} média · ${x.cnt.baixa} baixa</span></div>
+  <div class="stack"><i style="width:${x.cnt.alta/tot*100}%;background:#ef4444"></i><i style="width:${x.cnt.media/tot*100}%;background:#f59e0b"></i><i style="width:${x.cnt.baixa/tot*100}%;background:#9ca3af"></i></div></div>`}).join('');
+ $('#view').innerHTML=`<div class="bar">${semToggle()}<span class="muted small">Atualiza automaticamente sempre que um cartão muda de estado (ex.: para “Finalizado”).</span></div>${kpi}
+  <h3 class="mt" style="font-size:16px;margin:16px 0 8px">Quadro por UC</h3>${board}
+  <div class="grid2 mt"><div class="panel"><h3 style="font-size:16px;margin-bottom:10px">Progresso semanal</h3>${weeks}</div>
+   <div class="panel"><h3 style="font-size:16px;margin-bottom:10px">Incidência por relevância (tópicos)</h3>${inc}<div class="legend"><span><b style="background:#ef4444"></b>Alta</span><span><b style="background:#f59e0b"></b>Média</span><span><b style="background:#9ca3af"></b>Baixa</span></div></div></div>`;
+}
+
+/* ---------------- 5) tempo de estudo ---------------- */
+function renderTempo(){
+ const sem=S.ui.sem;const subs=semSubjects(sem);const ids=new Set(subs.map(s=>s.id));
+ const logs=S.logs.filter(l=>ids.has(l.subj)).sort((a,b)=>b.date.localeCompare(a.date)||b.ts-a.ts);
+ const f=S.ui.form||{date:todayStr(),subj:subs[0].id,topic:'',time:'',q:'',e:''};
+ if(!ids.has(f.subj))f.subj=subs[0].id;
+ const tps=topicsOf(f.subj);
+ const sumRows=subs.map(s=>{const a=logAgg(l=>l.subj===s.id);return `<tr><td>${subjTag(s)} ${esc(s.name)}</td><td>${hm(a.min)}</td><td>${a.q}</td><td>${a.e}</td><td>${accSpan(a.p)}</td></tr>`}).join('');
+ const days=[];for(let i=6;i>=0;i--){const d=addDays(todayStr(),-i);days.push([d,logAgg(l=>l.date===d&&ids.has(l.subj)).min])}
+ const maxM=Math.max(270,...days.map(d=>d[1]));
+ $('#view').innerHTML=`<div class="bar">${semToggle()}<span class="muted small">% de acertos: <span class="acc-r">vermelho &lt; 70%</span> · <span class="acc-y">amarelo 70–80%</span> · <span class="acc-g">verde 81–100%</span></span></div>
+  <div class="panel"><h3 style="font-size:16px;margin-bottom:10px">Registar estudo do dia</h3>
+   <div style="display:grid;grid-template-columns:140px 1.2fr 1.6fr 100px 100px 100px auto;gap:8px;align-items:end" class="tform">
+    <label class="f">Data<input class="inp" type="date" id="t-date" value="${f.date}"></label>
+    <label class="f">UC<select class="inp" id="t-subj">${subs.map(s=>`<option value="${s.id}" ${f.subj===s.id?'selected':''}>${esc(s.name)}</option>`).join('')}</select></label>
+    <label class="f">Tópico (opcional)<select class="inp" id="t-topic"><option value="">— Geral da UC —</option>${tps.map(t=>`<option value="${t.id}" ${f.topic===t.id?'selected':''}>${esc(t.title)}</option>`).join('')}</select></label>
+    <label class="f">Tempo (00:00h)<input class="inp" id="t-time" placeholder="00:00" value="${esc(f.time)}" inputmode="numeric" maxlength="6"></label>
+    <label class="f">Questões<input class="inp" id="t-q" type="number" min="0" value="${esc(f.q)}" placeholder="0"></label>
+    <label class="f">Erros<input class="inp" id="t-e" type="number" min="0" value="${esc(f.e)}" placeholder="0"></label>
+    <button class="btn pri" data-act="addLog" style="height:34px">Registar</button></div>
+   <div id="t-live" class="mt"></div><div class="err" id="t-err"></div></div>
+  <div class="grid2 mt">
+   <div class="panel"><h3 style="font-size:16px;margin-bottom:8px">Totais por UC</h3><div class="tblwrap"><table><thead><tr><th>UC</th><th>Tempo</th><th>Questões</th><th>Erros</th><th>% acertos</th></tr></thead><tbody>${sumRows}</tbody></table></div></div>
+   <div class="panel"><h3 style="font-size:16px;margin-bottom:8px">Últimos 7 dias</h3>
+    <div style="display:flex;gap:8px;align-items:flex-end;height:150px;padding-top:10px">${days.map(([d,m])=>`<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end"><span class="small muted">${m?hm(m).replace('h',''):''}</span><div style="width:100%;max-width:36px;height:${Math.max(2,m/maxM*100)}%;background:${m>=240?'var(--grn)':'var(--pri)'};border-radius:6px 6px 2px 2px"></div><span class="small">${DOW[dow(d)]}</span></div>`).join('')}</div>
+    <div class="small muted mt">Verde = meta diária atingida (≥ 4h).</div></div></div>
+  <div class="panel mt"><h3 style="font-size:16px;margin-bottom:8px">Histórico</h3><div class="tblwrap"><table><thead><tr><th>Data</th><th>UC</th><th>Tópico</th><th>Tempo</th><th>Questões</th><th>Erros</th><th>Acertos</th><th>% acertos</th><th></th></tr></thead><tbody>
+   ${logs.length?logs.map(l=>{const s=subjOf(l.subj);const tp=S.topics.find(t=>t.id===l.topic);const p=l.q?(l.q-l.e)/l.q*100:null;
+    return `<tr><td>${fmtFull(l.date)}</td><td>${subjTag(s)}</td><td class="small">${esc(tp?tp.title:'—')}</td><td>${hm(l.min)}</td><td>${l.q}</td><td>${l.e}</td><td>${l.q-l.e}</td><td>${p==null?'—':`<span class="acc-${accCls(p)}" title="${accMsg(p)}">${p.toFixed(0)}%</span>`}</td><td><button class="ico" data-act="delLog" data-id="${l.id}" title="Excluir">🗑</button></td></tr>`}).join(''):'<tr><td colspan="9" class="muted">Ainda sem registos.</td></tr>'}
+  </tbody></table></div></div>`;
+ const tf=document.querySelector('.tform');if(window.innerWidth<900)tf.style.gridTemplateColumns='1fr 1fr';
+ liveAcc();upgradeSelects($('#view'));
+}
+function readForm(){S.ui.form={date:$('#t-date').value,subj:$('#t-subj').value,topic:$('#t-topic').value,time:$('#t-time').value,q:$('#t-q').value,e:$('#t-e').value}}
+function liveAcc(){const el=$('#t-live');if(!el)return;const q=+$('#t-q').value||0,e=+$('#t-e').value||0;
+ if(q>0&&e<=q){const p=(q-e)/q*100;el.innerHTML=`<div class="accbox accbg-${accCls(p)}"><b class="acc-${accCls(p)}">${p.toFixed(1)}% de acertos</b> · ${q-e} certas em ${q} — ${accMsg(p)}</div>`}else el.innerHTML=''}
+
+/* ---------------- menus suspensos opacos ---------------- */
+let activeSel=null,ddW=0;
+function closeDD(){const m=$('#ddmenu');if(m)m.classList.remove('on');activeSel=null}
+function syncSelBtn(sel){
+ const b=sel._btn;if(!b)return;
+ const opt=sel.options[sel.selectedIndex]||sel.options[0];
+ b.className='selbtn '+sel.className.replace(/\bselhide\b/g,'').trim();
+ b.querySelector('span').textContent=opt?opt.textContent:'';
+}
+function openDD(sel,btn){
+ const m=$('#ddmenu');
+ if(activeSel===sel&&m.classList.contains('on')){closeDD();return}
+ activeSel=sel;ddW=window.innerWidth;
+ m.innerHTML=Array.from(sel.options).map((o,i)=>`<button type="button" class="ddopt ${i===sel.selectedIndex?'on':''}" data-ddi="${i}"><span>${esc(o.textContent)}</span><i>${i===sel.selectedIndex?'✓':''}</i></button>`).join('');
+ m.classList.add('on');
+ const r=btn.getBoundingClientRect();
+ const mw=Math.max(r.width,165),mh=Math.min(260,m.scrollHeight||220);
+ const left=Math.min(window.innerWidth-mw-8,Math.max(8,r.left));
+ const top=r.bottom+4+mh>window.innerHeight&&r.top>mh+12?r.top-mh-4:r.bottom+4;
+ m.style.minWidth=mw+'px';m.style.maxWidth=Math.min(360,window.innerWidth-16)+'px';
+ m.style.left=left+'px';m.style.top=Math.max(8,top)+'px';
+}
+function upgradeSelects(root){
+ (root||document).querySelectorAll('select').forEach(sel=>{
+  if(sel._btn)return syncSelBtn(sel);
+  const b=document.createElement('button');b.type='button';b.title=sel.title||'';
+  if(sel.getAttribute('style'))b.setAttribute('style',sel.getAttribute('style'));
+  b.innerHTML='<span></span>';
+  sel.classList.add('selhide');sel._btn=b;
+  sel.insertAdjacentElement('afterend',b);
+  syncSelBtn(sel);
+  b.addEventListener('click',ev=>{ev.stopPropagation();openDD(sel,b)});
+ });
+}
+
+/* ---------------- modais ---------------- */
+function openModal(html){closeDD();$('#modal').innerHTML=html;upgradeSelects($('#modal'));$('#mb').classList.add('on');const f=$('#modal').querySelector('input:not([type=checkbox]),.selbtn,textarea');if(f)f.focus()}
+function closeModal(){closeDD();$('#mb').classList.remove('on');$('#modal').innerHTML=''}
+function confirmBox(title,msg,act,id,btn='Excluir'){openModal(`<h3>${esc(title)}</h3><p class="muted">${msg}</p><div class="mact"><button class="btn" data-act="close">Cancelar</button><button class="btn danger" data-act="${act}" data-id="${id}">${esc(btn)}</button></div>`)}
+function cardModal(card,preDate){
+ const sem=S.ui.sem;const subs=semSubjects(sem);const{start,end}=semWeeks(sem);
+ const wk=addDays(start,S.ui.week*7);
+ const c=card||{subj:subs[0].id,title:'',imp:'media',kind:'estudo',date:preDate||(todayStr()>=wk&&todayStr()<=addDays(wk,6)?todayStr():wk),status:'todo',method:''};
+ openModal(`<h3>${card?'Editar tópico':'Adicionar tópico ao planeamento'}</h3>
+  <div class="mgrid">
+   <label class="f">UC<select class="inp" id="m-subj">${[...subs,GERAL].map(s=>`<option value="${s.id}" ${c.subj===s.id?'selected':''}>${esc(s.name)}</option>`).join('')}</select></label>
+   <label class="f">Data<input class="inp" type="date" id="m-date" value="${c.date}" min="${start}" max="${end}"></label>
+   <label class="f full">Tópico / tarefa<input class="inp" id="m-title" value="${esc(c.title)}" placeholder="Ex.: Mecanismos de defesa — resumo + 20 questões"></label>
+   <label class="f">Relevância<select class="inp" id="m-imp">${['alta','media','baixa'].map(k=>`<option value="${k}" ${c.imp===k?'selected':''}>${IMP[k]}</option>`).join('')}</select></label>
+   <label class="f">Tipo<select class="inp" id="m-kind">${Object.keys(KIND).map(k=>`<option value="${k}" ${c.kind===k?'selected':''}>${KIND[k]}</option>`).join('')}</select></label>
+   <label class="f">Estado<select class="inp" id="m-status">${ST_ORDER.map(k=>`<option value="${k}" ${c.status===k?'selected':''}>${STATUS[k]}</option>`).join('')}</select></label>
+   <label class="f">Concluir via<select class="inp" id="m-method">${['',...METHODS].map(m=>`<option value="${m}" ${c.method===m?'selected':''}>${m||'—'}</option>`).join('')}</select></label>
+   ${card?'':`<label class="small full" style="display:flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" id="m-addtopic" checked> Adicionar também à lista de tópicos da UC (separador UCs)</label>`}
+  </div><div class="err" id="m-err"></div>
+  <div class="mact"><button class="btn" data-act="close">Cancelar</button><button class="btn pri" data-act="saveCard" data-id="${card?card.id:''}">Guardar</button></div>`);
+}
+function topicModal(t,subj){
+ const s=subjOf(t?t.subj:subj);const{start,end}=semWeeks(s.sem);
+ openModal(`<h3>${t?'Editar tópico':'Novo tópico · '+esc(s.name)}</h3>
+  <div class="mgrid"><label class="f full">Tópico<input class="inp" id="tp-title" value="${esc(t?t.title:'')}"></label>
+   <label class="f">Relevância<select class="inp" id="tp-imp">${['alta','media','baixa'].map(k=>`<option value="${k}" ${(t?t.imp:'media')===k?'selected':''}>${IMP[k]}</option>`).join('')}</select></label>
+   ${t?'':`<label class="f">Agendar no planeamento (opcional)<input class="inp" type="date" id="tp-date" min="${start}" max="${end}"></label>`}</div>
+  <div class="err" id="tp-err"></div>
+  <div class="mact"><button class="btn" data-act="close">Cancelar</button><button class="btn pri" data-act="saveTopic" data-id="${t?t.id:''}" data-subj="${s.id}">Guardar</button></div>`);
+}
+function settingsModal(){
+ const st=S.settings;
+ const semBox=k=>{const c=st.sems[k];const subs=semSubjects(k);
+  return `<div class="panel" style="padding:12px"><h4 style="font-size:14px;margin-bottom:8px">${c.label}</h4><div class="mgrid">
+   <label class="f">Início do plano<input class="inp" type="date" id="s-${k}-start" value="${c.start}"></label>
+   <label class="f">Fim do plano (domingo)<input class="inp" type="date" id="s-${k}-end" value="${c.end}"></label>
+   <label class="small full" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="s-${k}-rev" ${c.revision?'checked':''}> Última semana dedicada só à revisão</label>
+   <label class="f">Nunca no mesmo dia (A)<select class="inp" id="s-${k}-ca"><option value="">—</option>${subs.map(s=>`<option value="${s.id}" ${c.conflicts[0]&&c.conflicts[0][0]===s.id?'selected':''}>${esc(s.name)}</option>`).join('')}</select></label>
+   <label class="f">… e (B)<select class="inp" id="s-${k}-cb"><option value="">—</option>${subs.map(s=>`<option value="${s.id}" ${c.conflicts[0]&&c.conflicts[0][1]===s.id?'selected':''}>${esc(s.name)}</option>`).join('')}</select></label>
+   </div><button class="btn sm mt" data-act="regen" data-v="${k}">↻ Guardar e regenerar o planeamento do ${c.label}</button></div>`};
+ openModal(`<h3>Definições</h3>
+  <div class="mgrid"><label class="f">Máx. UCs por dia<input class="inp" type="number" min="1" max="5" id="s-max" value="${st.maxPerDay}"></label>
+   <label class="f">Horas por dia (texto)<input class="inp" id="s-hours" value="${esc(st.hoursPerDay)}"></label></div>
+  <div style="display:flex;flex-direction:column;gap:10px;margin-top:10px">${semBox('S1')}${semBox('S2')}</div>
+  <div class="note mt">Regenerar substitui os cartões desse semestre (estados incluídos). Os tópicos das UCs e os registos de tempo mantêm-se.</div>
+  <div class="err" id="s-err"></div>
+  <div class="mact" style="justify-content:space-between;flex-wrap:wrap"><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn sm" data-act="export">⬇ Exportar backup</button><button class="btn sm" data-act="import">⬆ Importar backup</button><button class="btn sm" data-act="resetAll" style="color:var(--red)">Repor tudo</button></div>
+   <div style="display:flex;gap:6px"><button class="btn" data-act="close">Fechar</button><button class="btn pri" data-act="saveSettings">Guardar</button></div></div>`);
+}
+function readSettings(){
+ const st=S.settings;const mx=Math.min(5,Math.max(1,parseInt($('#s-max').value)||3));st.maxPerDay=mx;st.hoursPerDay=$('#s-hours').value||st.hoursPerDay;
+ for(const k of ['S1','S2']){const c=st.sems[k];const a=$(`#s-${k}-start`).value,b=$(`#s-${k}-end`).value;
+  if(!a||!b||b<a){$('#s-err').textContent='Datas inválidas no '+c.label+'.';return false}
+  c.start=a;c.end=b;c.revision=$(`#s-${k}-rev`).checked;
+  const ca=$(`#s-${k}-ca`).value,cb=$(`#s-${k}-cb`).value;c.conflicts=(ca&&cb&&ca!==cb)?[[ca,cb]]:[]}
+ return true;
+}
+
+/* ---------------- render principal ---------------- */
+function render(){
+ closeDD();
+ applyTheme();
+ upgradeSelects(document.querySelector('.top-row'));
+ renderHero();
+ ({plan:renderPlan,ciclos:renderCiclos,ucs:renderUCs,stats:renderStats,tempo:renderTempo}[S.ui.tab]||renderPlan)();
+ upgradeSelects($('#view'));
+}
+function commit(msg){save();render();if(msg)toast(msg)}
+
+/* ---------------- eventos ---------------- */
+document.addEventListener('click',e=>{
+ const ddo=e.target.closest('[data-ddi]');
+ if(ddo&&activeSel){const sel=activeSel;sel.selectedIndex=+ddo.dataset.ddi;syncSelBtn(sel);closeDD();sel.dispatchEvent(new Event('change',{bubbles:true}));return}
+ if(!e.target.closest('.selbtn,#ddmenu'))closeDD();
+ const a=e.target.closest('[data-act]');if(!a)return;
+ const act=a.dataset.act,id=a.dataset.id,v=a.dataset.v;
+ const card=id?S.cards.find(c=>c.id===id):null;
+ switch(act){
+  case 'tab':S.ui.tab=v;commit();window.scrollTo({top:0});break;
+  case 'sem':S.ui.sem=v;S.ui.week=currentWeekIdx(v);commit();break;
+  case 'week':S.ui.week=+v;commit();break;
+  case 'view':S.ui.view=v;commit();break;
+  case 'today':S.ui.week=currentWeekIdx(S.ui.sem);commit();break;
+  case 'calPrev':case 'calNext':{const[y,m]=S.ui.cal.split('-').map(Number);const d=new Date(y,m-1+(act==='calNext'?1:-1),1);S.ui.cal=ymd(d).slice(0,7);commit();break}
+  case 'goto':{e.preventDefault();const d=a.dataset.date;const sem=S.ui.sem;S.ui.tab='plan';S.ui.view='days';S.ui.week=weekOf(sem,d);commit();break}
+  case 'addCard':cardModal(null,a.dataset.date);break;
+  case 'editCard':if(card)cardModal(card);break;
+  case 'delCard':if(card)confirmBox('Excluir tópico do planeamento?',`“${esc(card.title)}” será removido do planeamento. Esta ação não pode ser desfeita.`,'confirmDelCard',id);break;
+  case 'confirmDelCard':S.cards=S.cards.filter(c=>c.id!==id);closeModal();commit('Tópico excluído');break;
+  case 'saveCard':{
+   const title=$('#m-title').value.trim(),date=$('#m-date').value;const{start,end}=semWeeks(S.ui.sem);
+   if(!title){$('#m-err').textContent='Escreva o tópico.';return}
+   if(!date||date<start||date>end){$('#m-err').textContent=`A data tem de estar entre ${fmtFull(start)} e ${fmtFull(end)}.`;return}
+   const o={subj:$('#m-subj').value,title,date,imp:$('#m-imp').value,kind:$('#m-kind').value,status:$('#m-status').value,method:$('#m-method').value};
+   if(card){Object.assign(card,o)}else{
+    const nc=Object.assign({id:uid(),sem:S.ui.sem,topicId:null,ord:Date.now()},o);
+    const at=$('#m-addtopic');if(at&&at.checked&&o.subj!=='geral'){const tp={id:uid(),subj:o.subj,title,imp:o.imp,order:Math.max(-1,...topicsOf(o.subj).map(t=>t.order))+1};S.topics.push(tp);nc.topicId=tp.id}
+    S.cards.push(nc);S.ui.week=weekOf(S.ui.sem,date)}
+   closeModal();commit(card?'Tópico atualizado':'Tópico adicionado');break}
+  case 'addTopic':topicModal(null,a.dataset.subj);break;
+  case 'editTopic':{const t=S.topics.find(x=>x.id===id);if(t)topicModal(t);break}
+  case 'saveTopic':{
+   const title=$('#tp-title').value.trim();if(!title){$('#tp-err').textContent='Escreva o tópico.';return}
+   const imp=$('#tp-imp').value;
+   if(id){const t=S.topics.find(x=>x.id===id);t.title=title;t.imp=imp;S.cards.filter(c=>c.topicId===id).forEach(c=>{c.imp=imp;c.title=c.kind==='consolidacao'?'Questões + revisão: '+title:title})}
+   else{const subj=a.dataset.subj;const s=subjOf(subj);const tp={id:uid(),subj,title,imp,order:Math.max(-1,...topicsOf(subj).map(t=>t.order))+1};S.topics.push(tp);
+    const d=$('#tp-date')&&$('#tp-date').value;if(d){const{start,end}=semWeeks(s.sem);if(d<start||d>end){$('#tp-err').textContent='Data fora do período do plano.';S.topics.pop();return}
+     S.cards.push({id:uid(),sem:s.sem,date:d,subj,topicId:tp.id,title,kind:'estudo',imp,status:'todo',method:'',ord:Date.now()})}}
+   closeModal();commit('Tópico guardado');break}
+  case 'delTopic':{const t=S.topics.find(x=>x.id===id);if(t)confirmBox('Excluir tópico?',`“${esc(t.title)}” e os respetivos cartões do planeamento serão removidos.`,'confirmDelTopic',id);break}
+  case 'confirmDelTopic':S.topics=S.topics.filter(t=>t.id!==id);S.cards=S.cards.filter(c=>c.topicId!==id);closeModal();commit('Tópico excluído');break;
+  case 'addLog':{readForm();const f=S.ui.form;const min=parseHM(f.time);const q=parseInt(f.q)||0,er=parseInt(f.e)||0;
+   if(!f.date){$('#t-err').textContent='Indique a data.';return}
+   if(min==null){$('#t-err').textContent='Tempo no formato 00:00 (ex.: 01:30).';return}
+   if(er>q){$('#t-err').textContent='O número de erros não pode ser maior do que o de questões.';return}
+   S.logs.push({id:uid(),date:f.date,subj:f.subj,topic:f.topic,min,q,e:er,ts:Date.now()});
+   S.ui.form={date:f.date,subj:f.subj,topic:'',time:'',q:'',e:''};commit('Registo guardado');break}
+  case 'delLog':confirmBox('Excluir registo?','Este registo de tempo/questões será removido.','confirmDelLog',id);break;
+  case 'confirmDelLog':S.logs=S.logs.filter(l=>l.id!==id);closeModal();commit('Registo excluído');break;
+  case 'settings':settingsModal();break;
+  case 'saveSettings':if(readSettings()){closeModal();commit('Definições guardadas')}break;
+  case 'regen':if(readSettings())confirmBox('Regenerar planeamento?',`Os cartões do ${esc(S.settings.sems[v].label)} serão recriados de raiz (os estados atuais perdem-se). Tópicos e registos de tempo mantêm-se.`,'confirmRegen',v,'Regenerar');break;
+  case 'confirmRegen':generate(id);S.ui.sem=id;S.ui.week=currentWeekIdx(id);S.ui.tab='plan';closeModal();commit('Planeamento regenerado');break;
+  case 'export':{const b=new Blob([JSON.stringify(S,null,1)],{type:'application/json'});const u=URL.createObjectURL(b);const l=document.createElement('a');l.href=u;l.download=`studyos-backup-${todayStr()}.json`;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);toast('Backup exportado');break}
+  case 'import':$('#importFile').click();break;
+  case 'resetAll':confirmBox('Repor tudo?','Apaga todo o progresso, registos e alterações e volta ao plano original.','confirmReset','x','Repor');break;
+  case 'confirmReset':try{localStorage.removeItem(LS_KEY)}catch(_){}closeModal();load();render();toast('Reposto');break;
+  case 'close':closeModal();break;
+ }
+});
+$('#mb').addEventListener('mousedown',e=>{if(e.target.id==='mb')closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(activeSel)closeDD();else closeModal()}});
+window.addEventListener('scroll',e=>{if(e.target!==$('#ddmenu'))closeDD()},true);
+window.addEventListener('resize',()=>{if(Math.abs(window.innerWidth-ddW)>20)closeDD()});
+document.addEventListener('change',e=>{
+ const el=e.target;
+ if(el.id==='importFile'){const f=el.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);if(!o.subjects||!o.cards)throw 0;S=o;closeModal();commit('Backup importado')}catch(_){toast('Ficheiro inválido')}};r.readAsText(f);el.value='';return}
+ if(el.id==='themeSel'){S.ui.theme=el.value;commit('Tema atualizado');return}
+ if(el.id==='t-subj'){readForm();S.ui.form.topic='';renderTempo();return}
+ const k=el.dataset.chg;if(!k)return;const id=el.dataset.id;
+ if(k==='status'||k==='method'){const c=S.cards.find(x=>x.id===id);if(!c)return;c[k]=el.value;commit(k==='status'&&el.value==='finalizado'?'Finalizado ✓ estatísticas atualizadas':null)}
+ else if(k==='timp'){const t=S.topics.find(x=>x.id===id);t.imp=el.value;S.cards.filter(c=>c.topicId===id).forEach(c=>c.imp=el.value);commit()}
+ else if(k==='exam'){const s=S.subjects.find(x=>x.id===id);s.exam=el.value;commit('Data do exame guardada')}
+ else if(k==='examOk'){const s=S.subjects.find(x=>x.id===id);s.examOk=el.checked;commit()}
+});
+document.addEventListener('input',e=>{
+ const el=e.target;
+ if(el.id==='t-time'){let d=el.value.replace(/\D/g,'').slice(0,4);if(d.length>2)d=d.slice(0,d.length-2)+':'+d.slice(-2);el.value=d}
+ if(el.id==='t-q'||el.id==='t-e')liveAcc();
+});
+document.addEventListener('blur',e=>{if(e.target.id==='t-time'){const el=e.target;const d=el.value.replace(/\D/g,'');if(d.length===1||d.length===2)el.value=pad(d)+':00';else if(d.length===3)el.value='0'+d[0]+':'+d.slice(1)}},true);
+/* drag and drop */
+let dragId=null;
+document.addEventListener('dragstart',e=>{if(e.target.closest&&e.target.closest('.card-ctrl,.ico'))return;const c=e.target.closest&&e.target.closest('.card');if(!c)return;closeDD();dragId=c.dataset.id;e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain',dragId)}catch(_){}c.classList.add('dragging')});
+document.addEventListener('dragend',e=>{document.querySelectorAll('.dragging,.over').forEach(x=>x.classList.remove('dragging','over'))});
+document.addEventListener('dragover',e=>{const z=e.target.closest&&e.target.closest('[data-drop-date],[data-drop-status]');if(!z||!dragId)return;e.preventDefault();e.dataTransfer.dropEffect='move';document.querySelectorAll('.over').forEach(x=>x!==z&&x.classList.remove('over'));z.classList.add('over')});
+document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest('[data-drop-date],[data-drop-status]');if(!z||!dragId)return;e.preventDefault();
+ const c=S.cards.find(x=>x.id===dragId);dragId=null;if(!c)return;
+ if(z.dataset.dropDate){c.date=z.dataset.dropDate}
+ if(z.dataset.dropStatus){c.status=z.dataset.dropStatus}
+ c.ord=Date.now();commit(c.status==='finalizado'&&z.dataset.dropStatus?'Finalizado ✓ estatísticas atualizadas':'Movido')});
+
+try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(_){}
+load();{const h=location.hash.slice(1);if(TABS.some(t=>t[0]===h))S.ui.tab=h}render();
+</script>
+</body>
+</html>
